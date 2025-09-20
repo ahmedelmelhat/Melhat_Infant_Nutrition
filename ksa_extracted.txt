@@ -1,0 +1,496 @@
+ دﻟﻴﻞ اﻟﺘﻐﺬﻳﺔ اﻟﺘﻜﻤﻴﻠﻴﺔ ﻟﻠﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل
+ﺑﺪاﻳﺔ ﺻﺤﻴﺔ ﻟﻄﻔﻠﻚ 
+1 ﺗﻌـــﺪ اﻟﺴـــﻨﻮات اﻷوﻟـــﻰ ﻣﻦ ﺣﻴـــﺎة اﻟﻄﻔـــﻞ ﻫﻲ اﻷﺳـــﺎس ﻟﻐﺮس
+/ aTehMarbuta.fina/aYeh.medi/aHah.medi/aSad.medi/aLam.init/uniFE8D /aLam.fina/aKaf.init/aAlif.fina/aKashida/aKashida/aKashida/aShin.medi/aMim.medi/aLam.init/uniFE8D /aBeh.fina/aQaf.init/uniFE8D/aWaw.fina/aAyn.init /aHeh.fina/aBeh.medi/aNun.medi/aJim.medi/aTeh.init/uniFEED ﻋﺎدات ﻏﺬاﺋﻴﺔ ﺻﺤﻴﺔ ﻃﻮال اﻟﻌﻤﺮ
+/ aTehMarbuta.fina/aLam.medi/aHah.init/aReh.fina/aMim.medi/aLam.init/uniFE8D /aHeh.isol/aDhal.fina/aKashida/aKashida/aKashida/aHeh.init /aYeh.fina/aKashida/aKashida/aKashida/aFeh.init /aReh.fina/aKashida/aKashida/aKashida/aYeh.medi/aBeh.medi/aKaf.init /uniFEAD/uniFEED/uniFEA9 /aNun.fina/aKashida/aKashida/aKashida/aYeh.init/aDal.fina/aLam.init/uniFE8D/aWaw.fina/aLam.medi/aLam.init/uniFEED ./uniFE80/uniFE8D/aDhal.fina/aKashida/aKashida/aKashida/aGhayn.medi/aLam.init/aAlif.fina/aBeh.init /aTehMarbuta.fina/aKashida/aKashida/aKashida/aTah.medi/aBeh.medi/aTeh.init/aReh.fina/aMim.medi/aLam.init/uniFE8D /uniFEBD/uniFE8D/aReh.fina/aKashida/aKashida/aKashida/aMim.init/aLam.init_aAlifHamza.fina/uniFE8D/uniFEED
+ /aMim.fina/aYeh.init/aDal.fina/aQaf.medi/aTeh.init /uniFEE5/uniFE87 ./aTehMarbuta.fina/aYeh.medi/aHah.medi/aSad.medi/aLam.init/uniFE8D /aTehMarbuta.fina/aYeh.medi/aYehHamza.init/uniFE8D/aDhal.fina/aGhayn.medi/aLam.init/uniFE8D /uniFE95/uniFE8D/uniFEA9/aAlif.fina/aAyn.medi/aLam.init/uniFE8D /aHeh.isol/aDhal.fina/aHeh.init /uniFEB1/aReh.fina/aGhayn.init /aYeh.fina/aFeh.init /uniFE93/aDal.fina/aAyn.init/aAlif.fina/aKashida/aKashida/aKashida/aSin.medi/aMim.medi/aLam.medi/aLam.init /aTehMarbuta.fina/aYeh.init/aReh.fina/aMim.medi/aAyn.medi/aLam.init/uniFE8D
+ /uniFEB1/uniFEA9/aAlif.fina/aKashida/aKashida/aKashida/aSin.medi/aLam.init/uniFE8D /aReh.fina/aHeh.medi/aKashida/aKashida/aKashida/aShin.medi/aLam.init/uniFE8D /aYeh.fina/aFeh.init /aAyn.fina/aYeh.medi/aDad.init/aReh.fina/aLam.medi/aLam.init /aTehMarbuta.fina/aYeh.medi/aHah.medi/aSad.init/uniFEED /aTehMarbuta.fina/aAyn.init/aWaw.fina/aNun.medi/aTeh.medi/aMim.init/uniFEED /aTehMarbuta.fina/aNun.init/uniFEAF/uniFE8D/aWaw.fina/aTeh.medi/aMim.init /aTehMarbuta.fina/aYeh.medi/aLam.medi/aYeh.medi/aMim.medi/aKaf.medi/aTeh.init /uniFE95/aAlif.fina/aKashida/aKashida/aKashida/aBeh.medi/aJim.init/uniFEED
+ /aMim.fina/aHeh.medi/aMim.init (/uniFEE1/aLam.init_aAlifHamza.fina/uniFE8D /aBeh.fina/aYeh.medi/aLam.medi/aHah.medi/aLam.init /aTehMarbuta.fina/aAyn.medi/aNun.medi/aSad.medi/aMim.medi/aLam.init/uniFE8D /aLam.fina/aYehHamza.init/uniFE8D/aDal.fina/aBeh.medi/aLam.init/uniFE8D) /uniFEED/uniFE83 /uniFEE1/aLam.init_aAlifHamza.fina/uniFE8D /aBeh.fina/aYeh.medi/aLam.medi/aHah.init /aAlifMaksura.fina/aLam.init/uniFE8D /aTehMarbuta.fina/aFeh.init/aAlif.fina/aDad.init/aLam.init_aAlifHamzabelow.fina/aAlif.fina/aBeh.init /aReh.fina/aMim.medi/aAyn.medi/aLam.init/uniFE8D /aNun.fina/aMim.init
+ /aYeh.fina/aKashida/aKashida/aKashida/aLam.medi/aQaf.medi/aAyn.medi/aLam.init/uniFE8D /aWaw.fina/aKashida/aKashida/aKashida/aMim.medi/aNun.medi/aLam.init/uniFE8D /aQaf.fina/aKashida/aKashida/aKashida/aYeh.medi/aQaf.medi/aHah.medi/aTeh.medi/aLam.init /aTehMarbuta.fina/aKashida/aKashida/aKashida/aMim.init/uniFEAF/aLam.medi_aAlif.fina/aLam.init/uniFE8D /aTehMarbuta.fina/aKashida/aKashida/aKashida/aYeh.medi/aYehHamza.init/uniFE8D/aDhal.fina/aGhayn.medi/aLam.init/uniFE8D /aReh.fina/aKashida/aKashida/aKashida/aSad.init/aAlif.fina/aNun.medi/aAyn.medi/aLam.init/uniFE8D /aAyn.fina/aKashida/aKashida/aKashida/aYeh.medi/aMim.medi/aJim.init /aReh.fina/aKashida/aKashida/aKashida/aYeh.medi/aFeh.init/aWaw.fina/aTeh.medi/aLam.init /aFathatan/uniFE8D/aDal.fina/aKashida/aKashida/aKashida/aJim.init
+./aHeh.fina/aLam.init /aMim.fina/aYeh.medi/aLam.medi/aSin.medi/aLam.init/uniFE8D /uniFEF1/aDal.fina/aSin.medi/aJim.medi/aLam.init/uniFE8D/uniFEED
+ وﻣﻦ ﻣﻨﻄﻠﻖ دور اﻟﻬﻴﺌﺔ اﻟﻌﺎﻣﺔ ﻟﻠﻐﺬاء واﻟﺪواء ﻓﻲ ﺗﻌﺰﻳﺰ اﻟﺼﺤﺔ
+اﻟﻌﺎﻣـــﺔ ﻟﻠﺮﺿـــﻊ وﺻﻐﺎر اﻷﻃﻔﺎل ورﻓﻊ ﻣﺴـــﺘﻮى اﻟﻮﻋـــﻲ ﺑﺎﻟﻐﺬاء 
+ﻟﻤﺴﺎﻋﺪة اﻟﻮاﻟﺪﻳﻦ ﻋﻠﻰ: اﻟﺼﺤﻲ ﻓﻘﺪ ﺗﻢ إﻋﺪاد ﻫﺬا اﻟﺪﻟﻴﻞ 
+اﻟﺘﻌﺮف ﻋﻠﻰ اﻟﺘﻐﺬﻳﺔ اﻟﺼﺤﻴﺔ اﻟﺴـــﻠﻴﻤﺔ واﻟﻤﻨﺎﺳـــﺒﺔ ﻟﻠﺮﺿﻊ ﻣﻨﺬ 
+ﺑﺪاﻳﺔ ﺗﻘﺪﻳﻢ اﻷﻏﺬﻳﺔ ﻓﻲ اﻟﺸﻬﺮ اﻟﺴﺎدس ﻣﻦ اﻟﻌﻤﺮ ﺣﺘﻰ ﻋﺎﻣﻪ 
+اﻷول، وأﻧﻮاع اﻷﻃﻌﻤﺔ اﻟﻤﻨﺎﺳﺒﺔ ﻟﻬﺬه اﻟﻔﺌﺔ اﻟﻌﻤﺮﻳﺔ.
+اﻟﺘﻌـــﺮف ﻋﻠـــﻰ اﻟﺘﻐﺬﻳـــﺔ اﻟﺼﺤﻴـــﺔ اﻟﺴـــﻠﻴﻤﺔ واﻟﻤﻨﺎﺳـــﺒﺔ ﻟﺼﻐـــﺎر 
+اﻷﻃﻔﺎل ﻣﻦ ﻋﻤﺮ ﺳﻨﻪ ﺣﺘﻰ ﺛﻼث ﺳﻨﻮات.
+اﻟﺘﻌـــﺮف ﻋﻠﻰ اﻟﺒﻴﺎﻧﺎت اﻟﻐﺬاﺋﻴﺔ ﻟﻤﻨﺘﺠـــﺎت اﻟﺮﺿﻊ ﺻﻐﺎر اﻻﻃﻔﺎل 
+وﻛﻴﻔﻴﺔ ﻗﺮاءﺗﻬﺎ واﺧﺘﻴﺎر اﻷﻛﺜﺮ ﺻﺤﻲ ﻣﻨﻬﺎ.
+ ﻧﺼﺎﺋـــﺢ ﻋﺎﻣـــﺔ ﺗﺴـــﺎﻫﻢ ﻓﻲ ﺗﻌﺰﻳـــﺰ اﻟﻨﻤﻮ اﻟﺴـــﻠﻴﻢ ﻟﻠﺮﺿﻊ وﺻﻐﺎر 
+اﻻﻃﻔﺎل. .1
+.2
+.3
+.4
+2ﺗﻐﺬﻳﺔ اﻟﺮﺿﻴﻊ ﻓﻲ ﻋﺎﻣﻪ اﻷول
+ﻣﺎ اﻟﻤﻘﺼﻮد
+ﺑﺎﻷﻏﺬﻳﺔ اﻟﺘﻜﻤﻴﻠﻴﺔ؟
+ﺗﻌـــﺮف اﻷﻏﺬﻳـــﺔ اﻟﺘﻜﻤﻴﻠﻴـــﺔ ﺑﺄﻧﻬﺎ اﻷﻏﺬﻳﺔ واﻟﺴـــﻮاﺋﻞ 
+اﻟﺘـــﻲ ﺗﻌﻄﻰ ﻟﻠﺮﺿﻴﻊ ﺧﻼل ﻓﺘﺮة اﻟﺘﻐﺬﻳﺔ اﻟﺘﻜﻤﻴﻠﻴﺔ ﻣﺎ 
+ ﺷـــﻬﺮاً ﻣﻦ اﻟﻌﻤﺮ، ﻋﻨﺪﻣـــﺎ ﻳﺼﺒﺢ ﺣﻠﻴﺐ 24   إﻟﻰ6  ﺑﻴـــﻦ
+اﻷم أو اﻟﺒﺪاﺋـــﻞ اﻟﻤﺼﻨﻌـــﺔ ﻟﺤﻠﻴـــﺐ اﻷم ﻏﻴـــﺮ ﻛﺎﻓﻴـــﺔ 
+ﺑﻤﻔﺮدﻫﺎ ﻟﺘﻠﺒﻴﺔ اﺣﺘﻴﺎﺟﺎت اﻟﺮﺿﻴﻊ اﻟﺘﻐﺬوﻳﺔ.
+ﻣﺎﻟﻌﻤﺮ اﻟﻤﻨﺎﺳﺐ
+ﻹدﺧﺎل اﻷﻏﺬﻳﺔ اﻟﺘﻜﻤﻴﻠﻴﺔ ؟
+( ﺑﺎﻻﻗﺘﺼﺎر ﻋﻠﻰ WHO) ﺗﻮﺻﻲ ﻣﻨﻈﻤﺔ اﻟﺼﺤـــﺔ اﻟﻌﺎﻟﻤﻴﺔ
+ﺣﻠﻴﺐ اﻷم ﻛﻤﺼﺪر رﺋﻴﺴـــﻲ ﻟﺘﻐﺬﻳـــﺔ اﻟﻄﻔﻞ اﻟﺮﺿﻴﻊ ﻣﻨﺬ 
+وﻻدﺗﻪ وﺣﺘﻰ اﻟﺸـــﻬﺮ اﻟﺴـــﺎدس. وﻓﻲ اﻟﺸـــﻬﺮ اﻟﺴﺎدس 
+ﻣﻦ ﻋﻤـــﺮ اﻟﺮﺿﻴﻊ ﺗﺒﺪأ اﻟﺤﺎﺟﺔ ﻟﺘﻘﺪﻳـــﻢ اﻷﻏﺬﻳﺔ اﻟﺘﻜﻤﻴﻠﻴﺔ 
+ﺗﻠﺒﻴـــﺔً ﻟﺰﻳـــﺎدة اﺣﺘﻴﺎﺟﺎﺗـــﻪ ﻣﻦ اﻟﺤﺪﻳـــﺪ واﻟﻌﻨﺎﺻـــﺮ اﻟﻐﺬاﺋﻴﺔ 
+اﻷﺧـــﺮى اﻟﺘﻲ ﺗﺘﺠـــﺎوز ﻣﺎ ﻳﻮﻓـــﺮه ﺣﻠﻴﺐ اﻻم، ﻣـــﻊ اﻟﺘﺄﻛﻴﺪ 
+ﻋﻠﻰ أﻫﻤﻴﺔ اﻻﺳـــﺘﻤﺮار ﺑﺎﻟﺮﺿﺎﻋﺔ اﻟﻄﺒﻴﻌﻴﺔ ﻟﻤﺪة ﺳـــﻨﺘﻴﻦ 
+ﻟـــﻜﻞ ﻣـــﻦ اﻷم واﻟﺮﺿﻴـــﻊ أو اﻻﺳـــﺘﻤﺮار ﺑﺈﻋﻄـــﺎء اﻟﺮﺿﻴـــﻊ 
+اﻟﺒﺪاﺋﻞ اﻟﻤﺼﻨﻌﺔ ﻟﺤﻠﻴﺐ اﻷم ﺣﺘﻰ إﺗﻤﺎﻣﻪ اﻟﺸـــﻬﺮ اﻟﺜﺎﻧﻲ 
+ﻋﺸـــﺮ ﻣـــﻦ اﻟﻌﻤﺮ وﻣﻦ ﺛـــﻢ اﻟﺤﻠﻴـــﺐ اﻟﻜﺎﻣﻞ اﻟﺪﺳـــﻢ ﺑﻌﺪ 
+اﻟﻌﺎم اﻷول ﻣﻦ اﻟﻌﻤﺮ.
+ﻣﺎ أﻫﻤﻴﺔ
+ﻋﺪم ﺗﺄﺧﻴﺮ اﻟﺒﺪء ﺑﺎﻷﻏﺬﻳﺔ اﻟﺘﻜﻤﻴﻠﻴﺔ ﻟﻠﺮﺿﻴﻊ؟ 
+ ﺣﻴـــﻦ ﻳﺼﺒﺢ ﺣﻠﻴﺐ ﺗﻠﺒﻴـــﺔ ﺟﻤﻴﻊ اﺣﺘﻴﺎﺟﺎﺗـــﻪ اﻟﺘﻐﺬوﻳﺔ
+اﻷم أو اﻟﺒﺪاﺋـــﻞ اﻟﻤﺼﻨﻌـــﺔ ﻟﺤﻠﻴـــﺐ اﻷم ﻏﻴـــﺮ ﻛﺎﻓـــﻲ 
+وﺣﺪه.
+أﺑﻜﺮ ﻟﺘﻘﺒﻞ أﻃﻌﻤﺔ ﺟﺪﻳﺪة.اﺳﺘﻌﺪاد 
+ ﻋﺎدات وﺗﻔﻀﻴﻼت ﻏﺬاﺋﻴﺔ.ﺑﻨﺎء
+
+3 اﻟﺘﻌﺮف ﻋﻠﻰ اﻟﺘﻐﺬﻳﺔ اﻟﺼﺤﻴﺔ اﻟﺴـــﻠﻴﻤﺔ واﻟﻤﻨﺎﺳـــﺒﺔ ﻟﻠﺮﺿﻊ ﻣﻨﺬ
+ﺑﺪاﻳﺔ ﺗﻘﺪﻳﻢ اﻷﻏﺬﻳﺔ ﻓﻲ اﻟﺸﻬﺮ اﻟﺴﺎدس ﻣﻦ اﻟﻌﻤﺮ ﺣﺘﻰ ﻋﺎﻣﻪ 
+اﻷول، وأﻧﻮاع اﻷﻃﻌﻤﺔ اﻟﻤﻨﺎﺳﺒﺔ ﻟﻬﺬه اﻟﻔﺌﺔ اﻟﻌﻤﺮﻳﺔ.
+اﻟﺘﻌـــﺮف ﻋﻠـــﻰ اﻟﺘﻐﺬﻳـــﺔ اﻟﺼﺤﻴـــﺔ اﻟﺴـــﻠﻴﻤﺔ واﻟﻤﻨﺎﺳـــﺒﺔ ﻟﺼﻐـــﺎر 
+اﻷﻃﻔﺎل ﻣﻦ ﻋﻤﺮ ﺳﻨﻪ ﺣﺘﻰ ﺛﻼث ﺳﻨﻮات.
+اﻟﺘﻌـــﺮف ﻋﻠﻰ اﻟﺒﻴﺎﻧﺎت اﻟﻐﺬاﺋﻴﺔ ﻟﻤﻨﺘﺠـــﺎت اﻟﺮﺿﻊ ﺻﻐﺎر اﻻﻃﻔﺎل 
+وﻛﻴﻔﻴﺔ ﻗﺮاءﺗﻬﺎ واﺧﺘﻴﺎر اﻷﻛﺜﺮ ﺻﺤﻲ ﻣﻨﻬﺎ.
+ ﻧﺼﺎﺋـــﺢ ﻋﺎﻣـــﺔ ﺗﺴـــﺎﻫﻢ ﻓﻲ ﺗﻌﺰﻳـــﺰ اﻟﻨﻤﻮ اﻟﺴـــﻠﻴﻢ ﻟﻠﺮﺿﻊ وﺻﻐﺎر 
+اﻻﻃﻔﺎل. 
+ﻣﺎﻫﻲ ﻋﻼﻣﺎت اﺳﺘﻌﺪاد اﻟﺮﺿﻴﻊﻟﻠﺒﺪء ﺑﺈﻃﻌﺎﻣﻪ أﻏﺬﻳﺔ ﺗﻜﻤﻴﻠﻴﺔ؟ 
+ﻗـــﺪ ﻳﻜﻮن اﺳـــﺘﻴﻘﺎظ اﻟﺮﺿﻴﻊ ﻟﻴﻼً دﻟﻴـــﻼً ﻋﻠﻰ ﺟﻮﻋﻪ، 
+ﻟﻜﻦ اﻟﺒﺪء ﺑﺘﻘﺪﻳـــﻢ اﻷﻏﺬﻳﺔ اﻟﺘﻜﻤﻴﻠﻴﺔ ﻣﺒﻜﺮاً ﻟﻦ ﻳﻐﻴﺮ 
+ﻧﻤـــﻂ اﻟﻨـــﻮم وﻋـــﺎدة ﻣـــﺎ ﻳﻜـــﻮن إرﺿﺎﻋـــﻪ ﻛﻤﻴـــﺔ أﻛﺒﺮ 
+ﻟﺤﻠﻴﺐ اﻷم أو )اﻟﺒﺪاﺋﻞ اﻟﻤﺼﻨﻌﺔ ﻟﺤﻴﺐ اﻷم( ﻛﺎﻓﻲ 
+ﺟـــﺪاً ﻓﻲ ﻫﺬا اﻟﻌﻤـــﺮ، ﺣﺘﻰ ﻳﺼﺒﺢ اﻟﺮﺿﻴﻊ ﺟﺎﻫﺰاً ﻟﻠﺒﺪء 
+ﺑﺎﻷﻏﺬﻳـــﺔ اﻟﺘﻜﻤﻴﻠﻴـــﺔ ﻓـــﻲ ﻋﻤﺮ اﻟﺴـــﺘﺔ أﺷـــﻬﺮ. وﻗﺪ 
+أﺛﺒﺘـــﺖ ﻋﺪة دراﺳـــﺎت اﻧﻪ ﻻ ﻳﻮﺟﺪ ﻋﻼﻗـــﺔ ﺑﻴﻦ ﻃﻮل 
+ﻣـــﺪة ﻧـــﻮم اﻟﺮﺿﻴﻊ وإدﺧـــﺎل اﻷﻏﺬﻳـــﺔ اﻟﺘﻜﻤﻴﻠﻴﺔ ﻓﻲ 
+ﻋﻤـــﺮ ﻣﺒﻜـــﺮ، ﻓﺄﻧﻤـــﺎط اﻟﻨـــﻮم ﺗﺨﺘﻠـــﻒ ﺣﺴـــﺐ ﻧﻤـــﻮ 
+ﻗﺎدر ﻋﻠﻰ ادﺧﺎل اﻟﻄﻌﺎم واﺑﻘﺎءه داﺧﻞ ﻓﻤﻪ وﻣﺤﺎوﻟﺔ ﻣﻀﻐﻪ.وﺷﺨﺼﻴﺔ اﻟﻄﻔﻞ. 
+ اﻟﺬي ﻳﺒﻠﻎ ﻫﻞ اﺳﺘﻴﻘﺎظ اﻟﺮﺿﻴﻊ
+ أﺷـــﻬﺮ أﺛﻨﺎء 4-5  ﻣﻦ اﻟﻌﻤﺮ ﻣﺎ ﺑﻴﻦ
+اﻟﻠﻴـــﻞ ﻋﻼﻣﺔ ﻋﻠﻰ أﻧﻪ ﻳﺠﺐ اﻟﺒﺪء 
+ﺑﺘﻘﺪﻳﻢ اﻷﻏﺬﻳﺔ اﻟﺘﻜﻤﻴﻠﻴﺔ؟ 
+4اﻟﺒﺪء ﺑﺘﻘﺪﻳﻢ اﻷﻏﺬﻳﺔ اﻟﺘﻜﻤﻴﻠﻴﺔ
+ اﻟﺬي ﻳﻜﻮن ﻓﻴﻪ اﻟﺮﺿﻴﻊ ﺑﻤﺰاج ﺟﻴﺪاً ﻟﻴﺲ ﻣﺠﻬﺪاً أو ﺷـــﺒﻌًﺎ، ﺣﻴﺚ ﻳﺼﻌﺐ ﻋﻠﻰ اﺧﺘﻴﺎر اﻟﻮﻗﺖ اﻟﻤﻨﺎﺳـــﺐ
+اﻟﻄﻔﻞ ﺗﻘﺒﻞ اﻟﻄﻌﺎم ﻓﻲ ﻫﺬه اﻟﺤﺎﻟﺔ. 
+ أن ﺗﻜﻮن ﺟﻠﺴﺘﻪ ﺻﺤﻴﺤﺔ وﻣﺴﺘﻘﻴﻤﺔ ﻟﺘﺴﻬﻴﻞ ﻋﻤﻠﻴﺔ اﻟﺒﻠﻊ. اﻟﺤﺮص ﻋﻠﻰ
+، ﺣﻴﺚ أن ﺷـــﻌﻮر اﻷﻣﻬﺎت ﺑﺎﻟﺘﻮﺗـــﺮ أﺛﻨﺎء ﻣﺤﺎوﻟﺘﻬﺎ إﻃﻌﺎم ﻃﻔﻠﻬﺎ ﻳﻤﻜﻦ اﻟﻬـــﺪوء واﻟﺘﺮوي أﺛﻨﺎء إﻃﻌﺎﻣﻪ
+أن ﻳﺆﺛﺮ ذﻟﻚ ﻋﻠﻰ أﻃﻔﺎﻟﻬﻦ.
+ ﻳﻌـــﺪ ﺣﻠﻴـــﺐ اﻷم أو اﻟﺒﺪاﺋﻞ اﻟﻤﺼﻨﻌـــﺔ ﻟﺤﻠﻴﺐ اﻷم ﻫـــﻮ اﻟﻐﺬاء ﺣﺘـــﻰ ﻣـــﻊ اﻟﺒـــﺪء ﺑﺎﻷﻏﺬﻳـــﺔ اﻟﺘﻜﻤﻴﻠﻴﺔ
+اﻟﺮﺋﻴﺴـــﻲ ﻃﻮال اﻟﺴـــﻨﺔ اﻷوﻟﻰ ﻣﻦ اﻟﻌﻤﺮ، وﻻ ﻳﻤﻜﻦ اﺳﺘﺒﺪاﻟﻪ ﺑﺎﻟﺤﻠﻴﺐ اﻟﻜﺎﻣﻞ اﻟﺪﺳﻢ إﻻ ﺑﻌﺪ ﺳﻨﺔ ﻣﻦ 
+اﻟﻌﻤﺮ ﺣﻴﺚ أﻧﻪ ﻻ ﻳﻔﻲ ﻟﻮﺣﺪه ﺑﺠﻤﻴﻊ ﻣﺘﻄﻠﺒﺎت اﻟﻌﻨﺎﺻﺮ اﻟﻐﺬاﺋﻴﺔ اﻟﻬﺎﻣﺔ ﻓﻲ ﻫﺬه اﻟﻤﺮﺣﻠﺔ اﻟﻌﻤﺮﻳﺔ.
+ ﺑﺎﻹﻃﻌﺎم أن ﻳﺨﺮج اﻟﺮﺿﻴﻊ اﻟﻄﻌﺎم ﻣﻦ ﻓﻤﻪ وﻫﺬه ﻟﻴﺴـــﺖ ﻋﻼﻣﺔ ﻋﻠﻰ ﻋﺪم ﻣـــﻦ اﻟﻄﺒﻴﻌـــﻲ ﻋﻨﺪ اﻟﺒﺪء
+اﻟﺘﻘﺒﻞ، ﺑﻞ ﻷﻧﻪ ﻟﻢ ﻳﺘﻌﻠﻢ ﺑﻌﺪ ﻋﻠﻰ دﻓﻊ اﻟﻄﻌﺎم ﻟﻠﺨﻠﻒ وﺑﻠﻌﻪ ﻓﻴﺠﺐ ﻣﻌﺎودة اﻟﻤﺤﺎوﻟﺔ ﺣﺘﻰ ﻳﺘﻌﻠﻢ. 
+ ﻣﻨﺨﻔﻀﺔ اﻟﺤﻼوة ﺛﻢ اﻟﺤﻠﻮة ﻣﻨﻬﺎ ﺗﺪرﻳﺠﻴًﺎ ﺣﺘﻰ ﻻ ﻳﺘﻌﻮد اﻟﻄﻔﻞ ﻋﻠﻰ اﻟﻤﺬاق اﻟﺒـــﺪء ﺑﺈﺧﺘﻴـــﺎر اﻷﻃﻌﻤﺔ
+اﻟﺤﻠﻮ ﻓﻴﺮﻓﺾ ﺗﻨﺎول ﻏﻴﺮه.
+اﻟﺒﺪء ﺑﺎﻟﺨﻀﺎر ﻗﺒﻞ اﻟﻔﺎﻛﻬﺔ، وﺑﺎﻟﺰﻫﺮة واﻟﺒﺮوﻛﻠﻲ ﻗﺒﻞ اﻟﺠﺰر واﻟﻘﺮع.ﻣﺜﺎل ﻋﻠﻰ ذﻟﻚ: 
+ ﻣﻦ اﻟﻄﻌﺎم ﻗﺒﻞ ﻣﺰﺟﻬﺎ ﺑﺒﻌﺾ ﻟﻤﺪة ﻻ ﺗﻘﻞ ﻋﻦ ﺛﻼﺛﺔ أﻳﺎم )ﻣﺜﻼً ﺑﻄﺎﻃﺲ  ﻓﻘﻂ اﻟﺒﺪء ﺑﻨﻮع واﺣﺪ ﻓﻘﻂ
+أو ﻛﻮﺳـــﻪ ﻓﻘﻂ(، ﻟﻴﺴـــﺎﻋﺪ ﻋﻠﻰ ﺗﻤﻴﻴﺰ ردة ﻓﻌﻞ اﻟﺮﺿﻴﻊ وﺳـــﻬﻮﻟﺔ ﻣﺮاﻗﺒﺔ أي أﻋﺮاض ﺗﺤﺴﺴﻴﺔ ﻣﻦ ﻧﻮع 
+اﻟﻄﻌﺎم، ﻛﺎﻟﻄﻔﺢ اﻟﺠﻠﺪي او ﻣﺸﺎﻛﻞ ﻓﻲ اﻟﺘﻨﻔﺲ أو ﺗﻐﻴﻴﺮ ﻓﻲ ﻟﻮن اﻟﺒﺮاز.
+ ﻣﺜﻞ اﻟﺒﺮﺗﻘـــﺎل أو اﻟﻔﻮاﻛﻪ ﻋﺎﻟﻴﺔ اﻟﺘﺤﺴـــﺲ ﻣﺜﻞ اﻟﻔﺮاوﻟـــﺔ أو اﻟﻜﻴﻮي ﻋـــﺪم اﻟﺒـــﺪء ﺑﺎﻟﻔﻮاﻛـــﻪ اﻟﺤﻤﻀﻴﺔ
+وﻣﺮاﻗﺒﺔ اﻟﻄﻔﻞ أﺛﻨﺎء اﻟﺒﺪء ﺑﺈدﺧﺎﻟﻬﺎ.
+ ﺟﺪاً ﺑﻤﻘﺪار ﻣﻠﻌﻘﺔ أو ﻣﻠﻌﻘﺘﻴﻦ.اﻟﺒﺪء ﺑﺈﻋﻄﺎء ﻛﻤﻴﺎت ﻗﻠﻴﻠﺔ
+ ﻋﻠﻰ ﺗﻨﺎول أﻛﺜﺮ ﻣﻦ اﻟﻜﻤﻴﺔ اﻟﺘﻲ ﻳﺤﺘﺎﺟﻬﺎ أو ﻳﺮﻏﺐ ﻓﻲ ﺗﻨﺎوﻟﻬﺎ.ﻋﺪم اﺟﺒﺎر اﻟﺮﺿﻴﻊ
+ ﺑﺎﻟﻤﻠﻌﻘﺔ اﻟﻤﺨﺼﺼﺔ ﻟﻠﺮﺿﻊ وﻟﻴﺲ ﺑﺎﻟﺮّﺿّﺎﻋﺔ ﻟﺘﻌﻠﻴﻤﻪ اﻟﻤﻀﻎ واﻟﺒﻠﻊ. ﺗﻘﺪﻳﻢ اﻟﻄﻌﺎم
+ وﺗﻨﻮﻋﻬﺎ وﻛﺬﻟﻚ زﻳـــﺎدة ﻛﻤﻴﺔ اﻟﻮﺟﺒﺔ اﻟﻮاﺣﺪة وﻋﺪد اﻟﻮﺟﺒﺎت ﺧﻼل اﻟﻴﻮم زﻳـــﺎدة ﻛﺜﺎﻓﺔ ﻗﻮام اﻷﻏﺬﻳﺔ
+ﺗﺪرﻳﺠﻴًﺎ ﻣﻊ اﻟﺘﻘﺪم ﺑﺎﻟﻌﻤﺮ. 
+ ﻧﻮﻋﺎً ﻣﻌﻴﻨﺎً ﻣﻦ اﻟﻄﻌﺎم ﻟﻔﺘﺮة ﻟﻜﻦ ﻗﺪ ﻳﻘﺒﻞ ﻧﻔﺲ اﻟﻨﻮع ﺑﻌﺪ ﺗﻜﺮار اﻟﺘﺠﺮﺑﺔ ﻣﺮة أﺧﺮى ﻗﺪ ﻳﺮﻓﺾ اﻟﻄﻔﻞ
+ﺑﻌﺪ ﻣﺪة.
+ ﺗﻬﻴﺊ اﻟﺮﺿﻴـــﻊ ﻟﺘﻘﺒـــﻞ ﻣﺬاﻗﺎت ﻣﺨﺘﻠﻔـــﺔ ﻣﻦ اﻷﻃﻌﻤـــﺔ ﺣﻴﺚ أن ﻣـــﻦ اﻟﺮاﺟـــﺢ أن اﻟﺮﺿﺎﻋـــﺔ اﻟﻄﺒﻴﻌﻴـــﺔ
+اﻟﻨﻜﻬﺎت ﻣﻦ اﻟﻄﻌﺎم اﻟﺬي ﺗﺄﻛﻠﻪ أﻣﻬﺎﺗﻬﻢ ﺳﺘﻨﺘﻘﻞ إﻟﻰ اﻟﺤﻠﻴﺐ اﻟﺬي ﻳﺘﻨﺎوﻟﻪ.ﺑﻌﺪ دﺧﻮل اﻟﺮﺿﻴﻊ اﻟﺸﻬﺮ اﻟﺴﺎدس وﻋﻨﺪ اﻟﺒﺪء ﺑﺈﻃﻌﺎم اﻟﺮﺿﻴﻊ
+ﻳﺠﺐ اﻟﺤﺮص ﻋﻠﻰ اﻵﺗﻲ:
+5ﻏﻴﺮ ﻣﻨﺎﺳﺒﺔ ﻓﻲ اﻟﻌﺎم اﻷول ﻣﻦ ﻋﻤﺮ اﻟﻄﻔﻞ
+ﻣﺎ ﻟﻤﺤﻈﻮرات
+ﻣﻦ اﻷﻃﻌﻤﺔ واﻟﻤﺸﺮوﺑﺎت ﻗﺒﻞ اﻛﻤﺎل اﻟﻄﻔﻞ ﻋﺎﻣﻪ اﻷول؟ 
+اﻟﻤﻠﺢ واﻟﺴﻜﺮ اﻟﻌﺴﻞ
+واﻟﻤﺤﻠﻴﺎت اﻟﺼﻨﺎﻋﻴﺔ أو 
+ﻣﻜﻌﺒﺎت ﻣﺮق اﻟﺪﺟﺎج 
+أﺛﻨﺎء ﺗﺤﻀﻴﺮ ﻃﻌﺎم 
+اﻟﻤﺸﺮوﺑﺎت اﻟﻤﺤﻼة اﻟﻄﻔﻞ
+وﻣﻨﻬﺎ ﻋﺼﺎﺋﺮ وﺷﺮاب 
+وﻧﻜﺘﺎر اﻟﻔﻮاﻛﻪ
+اﻟﻔﻮاﻛﻪ اﻟﻤﻌﻠﺒﺔ أو 
+اﻟﻤﺠﻤﺪة اﻟﻤﻀﺎف 
+إﻟﻴﻬﺎ ﻛﻤﻴﺎت ﻛﺒﻴﺮة ﻣﻦ 
+ اﻟﺨﻀﺎر اﻟﻤﻌﻠﺒﺔ أو اﻟﺴﻜﺮ
+اﻟﻤﺠﻤﺪة اﻟﻤﻀﺎف 
+اﻟﻴﻬﺎ ﻛﻤﻴﺎت ﻛﺒﻴﺮة ﻣﻦ 
+اﻟﻤﻠﺢ
+ﺑﻌﺾ اﻷﻃﻌﻤﺔ اﻟﺘﻲ 
+ﻗﺪ ﺗﺴﺒﺐ اﻟﺤﺴﺎﺳﻴﺔ 
+ﻣﺜﻞ زﺑﺪة اﻟﻔﻮل 
+اﻷﻃﻌﻤﺔ اﻟﺘﻲ ﻗﺪ اﻟﺴﻮداﻧﻲ
+ﺗﺴﺒﺐ اﻟﻐﺼﺔ أو 
+اﻻﺧﺘﻨﺎق، ﻣﺜﻞ اﻟﻌﻨﺐ، 
+اﻟﺘﻔﺎح، اﻟﺠﺰر ﻏﻴﺮ 
+اﻟﻤﻄﺒﻮخ، اﻟﻤﻜﺴﺮات، 
+اﻷﻃﻌﻤﺔ اﻟﻨﻴﺔ او ﻏﻴﺮ اﻟﻔﺸﺎر 
+اﻟﻤﻄﺒﻮﺧﺔ ﺟﻴﺪاً، ﻣﺜﻞ 
+اﻟﻠﺤﻮم واﻷﺳﻤﺎك 
+وﻏﻴﺮﻫﺎ/ uniFEE1/aAlif.fina/aAyn.medi/aTah.medi/aLam.init/uniFE8D /aAyn.fina/aKashida/aKashida/aKashida/aYeh.medi/aDad.init/aReh.fina/aLam.init/uniFE8D /uniFED5/uniFEED/aDhal.fina/aKashida/aKashida/aKashida/aTeh.init /uniFE8D/uniFEAB/uniFE87
+ /aReh.fina/aKaf.medi/aKashida/aKashida/aKashida/aSin.medi/aLam.init/aAlif.fina/aBeh.init /uniFEED/uniFE8D /aHah.fina/aKashida/aKashida/aKashida/aLam.medi/aMim.medi/aLam.init/aAlif.fina/aBeh.init /aHeh.fina/aKashida/aKashida/aKashida/aKaf.medi/aNun.medi/aMim.medi/aLam.init/uniFE8D
+ /aMim.fina/aHeh.medi/aLam.medi/aBeh.medi/aQaf.medi/aTeh.init /aAlifMaksura.fina/aLam.medi/aAyn.init /aKaf.fina/aKashida/aKashida/aKashida/aLam.init/uniFEAB /aReh.fina/aTheh.init/aWawHamza.fina/aYeh.init /aDal.fina/aQaf.init
+ /aMim.fina/aAyn.medi/aTah.init /aZeh.fina/aKashida/aKashida/aKashida/aYeh.init/aZeh.fina/aAyn.medi/aTeh.init /aNun.fina/aKashida/aKashida/aKashida/aKaf.medi/aMim.medi/aYeh.init/uniFEED . /uniFEE1/aAlif.fina/aKashida/aKashida/aKashida/aAyn.medi/aTah.medi/aLam.medi/aLam.init
+ /uniFEE1/uniFE8D/aDal.fina/aKhah.medi/aTeh.medi/aKashida/aKashida/aKashida/aSin.init/aAlif.fina/aBeh.init /aMim.fina/aHeh.medi/aLam.init /uniFEE1/aDal.fina/aKashida/aKashida/aKashida/aQaf.medi/aMim.medi/aLam.init/uniFE8D /uniFE80/uniFE8D/aDhal.fina/aKashida/aKashida/aKashida/aGhayn.medi/aLam.init/uniFE8D
+ /aNun.fina/aKashida/aKashida/aKashida/aMim.init /aFathatan/aLam.init_aAlif.fina/aDal.fina/aKashida/aKashida/aKashida/aBeh.init /aTehMarbuta.fina/aKashida/aKashida/aKashida/aYeh.medi/aAyn.medi/aYeh.medi/aBeh.medi/aTah.medi/aLam.init/uniFE8D /uniFE95/aAlif.fina/aKashida/aKashida/aKashida/aHeh.medi/aKaf.medi/aNun.medi/aMim.medi/aLam.init/uniFE8D
+ /aQaf.fina/aYeh.init/aReh.fina/aTah.init /aNun.fina/aAyn.init /aReh.fina/aKaf.medi/aKashida/aKashida/aKashida/aSin.medi/aLam.init/uniFE8D/uniFEED /aHah.fina/aLam.medi/aMim.medi/aLam.init/uniFE8D /aTehMarbuta.fina/aKashida/aKashida/aKashida/aFeh.init/aAlif.fina/aDad.init/uniFE87
+ /uniFE95/uniFE8D/uniFEED/aReh.fina/aKashida/aKashida/aKashida/aDad.medi/aKhah.medi/aLam.init/uniFE8D/uniFEED  /aHeh.fina/aKashida/aKashida/aKashida/aKaf.init/uniFE8D/aWaw.fina/aFeh.medi/aLam.init/uniFE8D  /aTehMarbuta.fina/aKashida/aKashida/aKashida/aFeh.init/aAlif.fina/aDad.init/uniFE8D
+ /aLam.fina/aYeh.medi/aBeh.medi/aKashida/aKashida/aKashida/aSin.init /aAlifMaksura.fina/aLam.medi/aAyn.init /aTehMarbuta.fina/aBeh.medi/aJim.init/aWaw.fina/aLam.init/uniFE8D /aYeh.fina/aKashida/aKashida/aKashida/aFeh.init /aTehMarbuta.fina/aKashida/aKashida/aKashida/aYeh.medi/aLam.init/aAlif.fina/aHah.medi/aLam.init/uniFE8D
+ /aAlif.fina/aKashida/aKashida/aKashida/aTah.init/aAlif.fina/aTah.medi/aBeh.medi/aLam.init/uniFE8D  -/uniFEC9/aReh.fina/aKashida/aKashida/aKashida/aQaf.medi/aLam.init/uniFE8D-/uniFEAD/aZeh.fina/aJim.medi/aLam.init/uniFE8D)  /uniFEDD/aAlif.fina/aKashida/aKashida/aKashida/aTheh.medi/aMim.medi/aLam.init/uniFE8D
+ – /uniFEE5/aWaw.fina/aMim.medi/aYeh.medi/aLam.medi/aLam.init/uniFE8D – /uniFEAF/aWaw.fina/aMim.medi/aLam.init/uniFE8D/uniFEED /aReh.fina/aMim.medi/aTeh.medi/aLam.init/uniFE8D -/uniFE93/aWaw.fina/aLam.medi/aHah.medi/aLam.init/uniFE8D
+ /aTehMarbuta.fina/aKashida/aKashida/aKashida/aYeh.medi/aAyn.medi/aYeh.medi/aBeh.medi/aTah.medi/aLam.init/uniFE8D  /uniFE8F/aAlif.fina/aKashida/aKashida/aKashida/aShin.medi/aAyn.init/aLam.init_aAlifHamza.fina/uniFE8D  -  /aLam.fina/aKashida/aKashida/aKashida/aSad.medi/aBeh.medi/aLam.init/uniFE8D
+(.../aAlif.fina/aHeh.init/aReh.fina/aYeh.medi/aGhayn.init/uniFEED
+اﻻﻧﺘﻈﺎم ﻓﻲ ﻋﻤﻠﻴﺔ اﻹﺧﺮاج
+ﻣﻦ دﻻﺋﻞ اﻟﺘﻐﺬﻳﺔ اﻟﺠﻴﺪة.
+/ aAlifMaksura.fina/aLam.medi/aAyn.init /uniFEDD/aDal.fina/aTeh.init /aReh.fina/aMim.medi/aTeh.medi/aSin.medi/aMim.init /aLam.fina/aKaf.medi/aKashida/aKashida/aKashida/aShin.medi/aBeh.init /uniFE95/aAlif.fina/aFeh.medi/aTeh.medi/aLam.init/aLam.init_aAlif.fina/uniFE8D/uniFEED /aReh.fina/aTeh.init/aWaw.fina/aTeh.medi/aLam.init/uniFE8D/uniFEED /uniFE80/aAlif.fina/aKaf.medi/aBeh.medi/aLam.init/uniFE8D /aAlif.fina/aMim.init/uniFE83
+./uniFEE1/aAlif.fina/aAyn.medi/aTah.medi/aLam.init/uniFE8D /aNun.fina/aMim.init /aHeh.fina/aTeh.medi/aYeh.init/aAlif.fina/aFeh.medi/aKaf.init /aAlifMaksura.fina/aLam.medi/aAyn.init /aLam.fina/aSad.medi/aHah.medi/aYeh.init /aMim.fina/aLam.init /uniFEED/uniFE83 /aAyn.fina/aYehHamza.init/aAlif.fina/aJim.init /aLam.fina/aFeh.medi/aTah.medi/aLam.init/uniFE8D /uniFEE5/uniFE83
+ﺗﺤﻀﻴﺮ ﻃﻌﺎم اﻟﺮﺿﻊ
+ﻟﺘﺤﻀﻴﺮ ﻃﻌﺎم اﻟﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل
+ﻓﻲ اﻟﻤﻨﺰل ﻓﻮاﺋﺪ ﻋﺪﻳﺪة ﻣﻨﻬﺎ:
+ﻣﻦ اﻟﻄﺮق اﻟﺼﺤﻴﺔ ﻟﻄﺒﺦ اﻷﻃﻌﻤﺔ
+•  ﺿﻤﺎن ﺟﻮدة اﻟﻄﻌﺎم وﻧﻈﺎﻓﺔ اﻟﻤﻌﺪات.ﻟﻠﺮﺿﻊ واﻷﻃﻔﺎل:
+• ﺿﻤـــﺎن ﻣﻌﺮﻓـــﺔ ﻧـــﻮع اﻷﺻﻨـــﺎف اﻟﻤﺴـــﺘﺨﺪﻣﺔ 
+واﻟﻤﻀﺎﻓﺎت.
+•  اﻟﺤﺮﻳـــﺔ ﺑﺎﺧﺘﻴـــﺎر أﻧﻮاع اﻟﺨﻀـــﺎر أو اﻟﻔﻮاﻛﻪ أو اﻟﻠﺤﻮم 
+واﻟﺘﺤﻜﻢ ﺑﻘﻮام اﻟﻄﻌﺎم ﺑﻤﺎ ﻳﺘﻨﺎﺳـــﺐ ﻣﻊ ﻋﻤﺮ اﻟﻄﻔﻞ 
+وﺷﻬﻴﺘﻪ.
+ﻃﺮق اﻟﺘﺤﻀﻴﺮ
+اﻟﻄﺒﺦ ﺑﺎﻟﺒﺨﺎر 
+اﻟﻄﺒﺦ ﺑﺎﻟﺴﻠﻖ
+ﺛﻢ اﺳﺘﺨﺪام ﻣﺎء اﻟﺴﻠﻖ وﺧﻠﻄﻪ ﻟﻴﻜﻮن ﻗﻮاﻣﻪ ﻣﻨﺎﺳﺒﺎً  o
+.ﻟﻠﻄﻔﻞ
+ ﺑﻌـــﺾ اﻟﻔﻴﺘﺎﻣﻴﻨﺎت، ﻣﺜـــﻞ ﻓﻴﺘﺎﻣﻴﻨـــﺎت ب وﻓﻴﺘﺎﻣﻴﻦ ج، o
+ ﻳﻤﻜـــﻦ أن ﺗﻔﻘـــﺪ أﺛﻨﺎء اﻟﻄﻬﻲ. وﻳﺘﻴﺢ اﺳـــﺘﺨﺪام ﺑﻘﺎﻳﺎ ﻣﺎء
+اﻟﻄﻬﻲ إﻟـــﻰ اﻷﻃﻌﻤﺔ اﻟﻤﻄﺤﻮﻧﺔ أو اﻟﻤﻬﺮوﺳـــﺔ ﺑﺈﻋﺎدة 
+ﺑﻌﺾ اﻟﻔﻴﺘﺎﻣﻴﻨﺎت ﻣﺮة أﺧﺮى إﻟﻰ اﻟﻄﺒﻖ اﻟﺬي ﻳﻌﺪ.
+* ﺗﺠﻨـــﺐ ﻃﻬـــﻲ اﻟﺨﻀﺮوات واﻟﻔﻮاﻛـــﻪ اﻟﻄﺎزﺟﺔ ﻟﻤﺪة ﻃﻮﻳﻠـــﺔ أو ﺗﻘﻄﻴﻌﻬﺎ ﻟﻔﺘﺮة 
+ﻃﻮﻳﻠﺔ ﻗﺒﻞ اﻟﻄﻬﻲ ﺣﺘﻰ ﻻ ﺗﻔﻘﺪ ﻣﺤﺘﻮاﻫﺎ ﻣﻦ اﻟﻔﻴﺘﺎﻣﻴﻨﺎت واﻟﻤﻌﺎدن. 
+6
+7ﺣﻮل ﺗﺤﻀﻴﺮ اﻟﻄﻌﺎم ﻟﻠﺮﺿﻴﻊ
+ ﻹﻋﺪاد وﺟﺒـــﺎت اﻟﺮﺿﻊ ﻗﺒﻞ ﻋﻤﺮ ﻳﺴـــﺘﺨﺪم ﺣﻠﻴـــﺐ اﻷم أو اﻟﺒﺪاﺋـــﻞ اﻟﻤﺼﻨﻌﺔ ﻟﺤﻠﻴـــﺐ اﻷم
+ أﺷـــﻬﺮ ﻣﻦ ﻋﻤﺮ اﻟﺮﺿﻴﻊ ﻓﻲ 6  اﻟﺴـــﻨﺔ. وﻳﻤﻜﻦ اﺳـــﺘﺨﺪام اﻟﺤﻠﻴﺐ اﻟﻜﺎﻣﻞ اﻟﺪﺳـــﻢ ﺑﻌﺪ ﻋﻤﺮ
+اﻋـــﺪاد اﻟﻮﺟﺒـــﺎت إذا ﻛﺎﻧﺖ اﻟﻮﺻﻔﺔ ﺗﺘﻄﻠـــﺐ ﻓﻘﻂ ﻛﻤﻴﺔ ﻗﻠﻴﻠﺔ ﻣﻦ اﻟﺤﻠﻴـــﺐ أو اﻟﺰﺑﺎدي، وﻟﻦ 
+ﻳﻜﻮن ﻟﻠﻨﻮع اﻟﻤﺴـــﺘﺨﺪم )ﻛﺎﻣﻞ اﻟﺪﺳـــﻢ أو ﻗﻠﻴﻞ اﻟﺪﺳﻢ( ﺗﺄﺛﻴﺮ ﻛﺒﻴﺮ ﻋﻠﻰ اﻟﻤﺤﺘﻮي اﻟﻐﺬاﺋﻲ 
+ﻷن اﻟﻜﻤﻴﺎت اﻟﻤﺴﺘﺨﺪﻣﺔ ﻓﻲ اﻟﻄﺒﺦ ﻗﻠﻴﻠﺔ. / uniFE80/aAlif.fina/aNun.medi/aTheh.init/uniFE83 /uniFEF1/uniFEA9/aAlif.fina/aBeh.init/aZeh.fina/aLam.init/uniFE8D /uniFEED/uniFE83 /aMim.fina/aSin.init/aDal.fina/aLam.init/uniFE8D /aLam.fina/aYeh.medi/aLam.medi/aQaf.init /uniFEED/uniFE83 /aLam.fina/aMim.init/aAlif.fina/aKaf.init /aBeh.fina/aYeh.medi/aLam.medi/aHah.medi/aLam.init/uniFE8D /uniFEE1/uniFE8D/aDal.fina/aKhah.medi/aTeh.medi/aSin.init/uniFE8D /aNun.fina/aKaf.medi/aMim.medi/aYeh.init /aLam.fina/aHeh.init
+/aQuestion/aAyn.fina/aYeh.medi/aDad.init/aReh.fina/aLam.init/uniFE8D /uniFEE1/aAlif.fina/aAyn.medi/aTah.init /uniFEA9/uniFE8D/aDal.fina/aAyn.init/uniFE8D
+  و ﻳﻤﻜﻨـــﻚ اﺳـــﺘﺨﺪام ﺑﺪاﺋﻞ اﻟﺤﻠﻴﺐ ﻣﺜـــﻞ ﺣﻠﻴﺐ اﻟﺼﻮﻳـــﺎ ﻏﻴﺮ اﻟﻤﺤﻠـــﻰ، ﺣﻠﻴﺐ اﻟﻠﻮزﻧﻌـــﻢ،
+ﺑﻜﻤﻴﺎت ﻗﻠﻴﻠﺔ أﺛﻨﺎء اﻟﻄﺒﺦ ﺑﻌﺪ ﻋﻤﺮ اﻟﺴﺘﺔ أﺷﻬﺮ ﻣﻦ ﻋﻤﺮ اﻟﺮﺿﻴﻊ./aQuestion/aAyn.fina/aYeh.medi/aDad.init/aReh.fina/aLam.init/uniFE8D /uniFE95/aAlif.fina/aBeh.medi/aJim.init/uniFEED /uniFEA9/uniFE8D/aDal.fina/aAyn.init/uniFE8D /uniFE80/aAlif.fina/aNun.medi/aTheh.init/uniFE83 /uniFEEF/aReh.fina/aKhah.init/aLam.init_aAlifHamza.fina/uniFE8D /aBeh.fina/aYeh.medi/aLam.medi/aHah.medi/aLam.init/uniFE8D /aLam.fina/aYehHamza.init/uniFE8D/aDal.fina/aBeh.init /uniFEE1/uniFE8D/aDal.fina/aKhah.medi/aTeh.medi/aSin.init/uniFE8D /aNun.fina/aKaf.medi/aMim.medi/aYeh.init /aLam.fina/aHeh.init
+  ﻓﻤﺜﻼً إذا ﻛﻨﺖ ﺗﻘﺪم ﻟﻄﻔﻠﻚ ﻓﺎﻛﻬﺔ ﺣﺎﻣﻀﺔ ﻣﺜﻞ اﻟﺘﻔﺎح اﻷﺧﻀﺮ ﻻﺣﺎﺟﺔ ﻹﺿﺎﻓﺔ اﻟﺴـــﻜﺮ.
+أو ﻏﻴﺮﻫـــﺎ، ﻓﻴﻤﻜـــﻦ إﺿﺎﻓـــﺔ اﻟﻘﻠﻴﻞ ﻣﻦ ﻋﺼﻴـــﺮ اﻟﺒﺮﺗﻘـــﺎل ﻟﺠﻌﻠﻬﺎ أﻗﻞ ﺣﻤﻮﺿـــﺔ أو ﻣﺰﺟﻬﺎ ﻣﻊ 
+ﻓﺎﻛﻬﺔ أﻛﺜﺮ ﺣﻼوة ﻣﺜﻞ اﻟﺘﻤﺮ واﻟﻤﺎﻧﺠﻮ./aQuestion/aReh.fina/aKaf.medi/aSin.medi/aLam.init/uniFE8D /aNun.fina/aMim.init /aLam.fina/aYeh.medi/aLam.medi/aQaf.medi/aBeh.init /uniFE95/aAlif.fina/aBeh.medi/aJim.init/aWaw.fina/aLam.init/uniFE8D /aTehMarbuta.fina/aYeh.medi/aLam.medi/aHah.medi/aTeh.init /aNun.fina/aKaf.medi/aMim.medi/aYeh.init /aLam.fina/aHeh.init
+  أو ﺗﻮاﺑﻞ إﻟﻰ ﻃﻌـــﺎم اﻟﺮﺿﻊ وﻳﻤﻜـــﻦ ﺗﺪرﻳﺠﻴﺎًﻣـــﻦ اﻟﻤﻬـــﻢ ﻋـــﺪم اﻟﺒﺪء ﺑﺈﺿﺎﻓـــﺔ أي ﻧﻜﻬـــﺎت
+اﺳـــﺘﺨﺪام اﻷﻋﺸـــﺎب واﻟﺘﻮاﺑﻞ ﺑﻜﻤﻴﺎت ﻗﻠﻴﻠﺔ. ﻛﻤﺎ ﻳﻤﻜﻦ إﻛﺴـــﺎب اﻟﻮﺟﺒﺎت اﻟﻨﻜﻬﺔ ﺑﺈﺿﺎﻓﺔ 
+اﻟﺒﺼﻞ واﻟﻮرﻗﻴﺎت ﻣﺜﻞ اﻟﺒﻘﺪوﻧﺲ واﻟﻜﺰﺑﺮة./aQuestion/aAyn.fina/aYeh.medi/aDad.init/aReh.fina/aLam.init/uniFE8D /uniFEE1/aAlif.fina/aAyn.medi/aTah.init /aAlifMaksura.fina/aLam.init/uniFE87 /aLam.fina/aBeh.init/uniFE8D/aWaw.fina/aTeh.medi/aLam.init/uniFE8D/uniFEED /uniFE8F/aAlif.fina/aShin.medi/aAyn.init/aLam.init_aAlifHamza.fina/uniFE8D /aTehMarbuta.fina/aFeh.init/aAlif.fina/aDad.init/uniFE87 /aNun.fina/aKaf.medi/aMim.medi/aYeh.init /aLam.fina/aHeh.init
+  اﻟﺘﻲ ﻻ ﺗﺤﺘﻮي ﻋﻠﻰ أي ﺳﻜﺮ أو ﻣﻠﺢ أو ﻧﻜﻬﺔ ﻣﻀﺎﻓﺔ، ﻋﻠﻰ ﺳﺒﻴﻞﻳﻤﻜﻨﻚ ﺗﻘﺪﻳﻢ اﻟﺤﺒﻮب
+اﻟﻤﺜﺎل ﺣﺒﻮب اﻟﻘﻤﺢ أو اﻟﺸﻮﻓﺎن أو اﻟﺪﺧﻦ./aQuestion /uniFEAD/aAlif.fina/aTah.medi/aFeh.init/aLam.init_aAlifHamzabelow.fina/uniFE8D /uniFE8F/aWaw.fina/aBeh.medi/aHah.init /aYeh.fina/aLam.medi/aFeh.medi/aTah.init /uniFE80/aAlif.fina/aTah.medi/aAyn.init/uniFE87 /aNun.fina/aKaf.medi/aMim.medi/aYeh.init /aLam.fina/aHeh.init
+ . ﻳﻤﻜﻨﻚ اﺳﺘﺨﺪام اﻷرز اﻷﺑﻴﺾ اﻟﻌﺎدي وﻃﻬﻴﻪ ﺟﻴﺪاً ﺛﻢ ﻃﺤﻨﻪ أو ﻫﺮﺳﻪﻟﻴﺲ ﻟﻪ ﺣﺎﺟﺔ،/aQuestion/uniFEDD/aAlif.fina/aFeh.medi/aTah.init/aLam.init_aAlifHamza.fina/aAlif.fina/aBeh.init /uniFEB9/aAlif.fina/aKhah.init /uniFEAF/uniFEAD/uniFE83 /uniFEE1/uniFE8D/aDal.fina/aKhah.medi/aTeh.medi/aSin.init/uniFE8D /aAlifMaksura.fina/aLam.init/uniFE87 /uniFE9D/aAlif.fina/aTeh.medi/aHah.init/uniFE83 /aLam.fina/aHeh.init اﺳﺌﻠﺔ ﺷﺎﺋﻌﺔ
+ﻗﻮام اﻷﻃﻌﻤﺔاﻟﻤﻘﺪﻣﺔ ﻟﻠﺮﺿﻴﻊ
+ﺛﻢ ﻳﺠـــﺐ أن ﺗﻜـــﻮن اﻷﻃﻌﻤﺔ اﻷوﻟـــﻰ ﻣﻄﺤﻮﻧـــﺔ ﺟﻴّﺪاً 
+ﺗﺤﻮﻳﻠﻬﺎ ﺗﺪرﻳﺠﻴﺎً إﻟﻰ ﻣﻬﺮوﺳﺔ ﺛﻢ ﻗﻄﻊ ﺻﻐﻴﺮة )أﺻﺎﺑﻊ( ﺣﺴﺐ ﻋﻤﺮ اﻟﺮﺿﻴﻊ 
+وﻗﺪرﺗﻪ./ aTehMarbuta.fina/aNun.init/aWaw.fina/aHah.medi/aTah.medi/aMim.medi/aLam.init/uniFE8D /aTehMarbuta.fina/aMim.medi/aAyn.medi/aTah.init/aLam.init_aAlifHamza.fina/uniFE8D
+ ﻣـــﻦ اﻟﻤﻬﻢ زﻳﺎدة ﻗﻮام أﻏﺬﻳﺔ اﻟﺮﺿﻊ ﻣﻊ زﻳﺎدة اﻟﻌﻤﺮ،
+ﻟﺘﺸﺠﻴﻌﻪ ﻋﻠﻰ اﻟﻤﻀﻎ وﻗﺒﻮل اﻷﻃﻌﻤﺔ اﻟﺠﺪﻳﺪة.
+ﻳﻤﻜـــﻦ ﺗﻘﻄﻴﻊ اﻟﺨﻀﺎر واﻟﻔﻮاﻛﻪ اﻟﻠﻴﻨﺔ ﻗﻄﻌﺎً ﺻﻐﻴﺮة أو ﻋﻠﻰ 
+ﺷـــﻜﻞ أﺻﺎﺑـــﻊ ﻟﺘﺸـــﺠﻴﻊ اﻟﻘـــﺪرة ﻋﻠـــﻰ اﻟﻤﻀـــﻎ وﻋﻠﻰ إﻣﺴـــﺎك 
+اﻷﺷﻴﺎء ﺑﻴﺪه وإﻃﻌﺎم ﻧﻔﺴﻪ.
+اﻟﺤـــﺮص ﻋﻠﻰ ﻗـــﺮاءة اﻟﻌﻤﺮ اﻟﻤﻜﺘﻮب ﻋﻠـــﻰ ﻋﺒﻮات اﻷﻃﻌﻤﺔ 
+اﻟﺠﺎﻫﺰة وﻓﻖ ﻣﺎ ﻫﻮ ﻣﻮﺿﺢ ﻋﻠﻰ اﻟﻌﺒﻮة، ﻟﻴﻜﻮن ﻗﻮاﻣﻪ ﻣﻨﺎﺳﺒﺎً 
+ﻟﻘـــﺪرات اﻟﻄﻔﻞ ﻋﻠﻰ اﻟﻤﻀـــﻎ ، ﺣﻴﺚ ﺗﻠﺰم اﻟﻬﻴﺌﺔ اﻟﻌﺎﻣﺔ ﻟﻠﻐﺬاء 
+واﻟـــﺪواء ﻣﺼﻨﻌﻲ وﻣﺴـــﺘﻮردي أﻏﺬﻳﺔ اﻟﺮﺿﻊ وﺻﻐـــﺎر اﻷﻃﻔﺎل 
+ﻋﻠﻰ وﺿﻊ اﻟﻌﻤﺮ اﻟﻤﻮﺻﻰ ﺑﺎﺳﺘﺨـﺪام اﻟﻤﻨﺘﺞ ﻟﻪ./ aTehMarbuta.fina/aSin.init/uniFEED/aReh.fina/aHeh.medi/aMim.medi/aLam.init/uniFE8D /aTehMarbuta.fina/aMim.medi/aAyn.medi/aTah.init/aLam.init_aAlifHamza.fina/uniFE8D
+8
+
+9
+ﻗﻮام اﻷﻃﻌﻤﺔاﻟﻤﻘﺪﻣﺔ ﻟﻠﺮﺿﻴﻊ
+اﻷﻃﻌﻤﺔ اﻷوﻟﻰ ﻳﺠﺐ أن ﺗﻜﻮن ﻣﻄﺤﻮﻧﺔ ﻃﺤﻨﺎً ﻧﺎﻋﻤﺎً )ﻣﺴﺤﻮﻗﺔ(.
+أرز 
+ﺧﻀﺎرﻣﻄﺤﻮن 
+ﻓﺎﻛﻬﺔﻣﻄﺤﻮﻧﺔ 
+ﻣﻄﺤﻮﻧﺔ 
+ارز ﻣﺴﻠﻮق
+ﻓﺎﻛﻬﺔوﻣﻬﺮوس
+ﺧﻀﺎرﻣﻬﺮوﺳﺔ
+ﻣﻬﺮوﺳﺔ
+ﻗﻄﻊ
+ﻗﻄﻊ ﻣﻦأرزﻓﺎﻛﻬﺔ 
+اﻟﻠﺤﻢ واﻟﺨﻀﺎر ﻧﺒﺪأ زﻳﺎدة اﻟﻘﻮام ﺗﺪرﻳﺠﻴﺎً ﻟﺘﺸﻤﻞ اﻟﻤﻬﺮوس؛ ﻟﺘﺸﺠﻴﻌﻪ ﻋﻠﻰ اﻟﻤﻀﻎ.
+ﻧﺒﺪأ ﺑﺘﻘﺪﻳﻢ ﻗﻄﻊ اﻟﻄﻌﺎم اﻟﺼﻐﻴﺮة)أﺻﺎﺑﻊ اﻟﻄﻌﺎم(؛ ﻟﺘﺸـــﺠﻴﻊ اﻟﻄﻔﻞ 
+ﻋﻠﻰ ﺗﻨﺎول ﻃﻌﺎﻣﻪ ﺑﻨﻔﺴﻪ أو أﺛﻨﺎء ﺟﻠﻮﺳﻪ ﻣﻊ اﻟﻌﺎﺋﻠﺔ. 
+ﻧﺼﺎﺋﺢ ﺑﺸﺄن أﺻﺎﺑﻊ اﻟﻄﻌﺎم:
+ ﻋﻨﺪ ﺗﻘﺪﻳﻢ اﻟﻄﻌﺎم ﻣﻦ ﺧﻠﻮه ﻣﻦ أي ﻗﺸﺮة ﻗﺎﺳﻴﺔ.اﻟﺘﺄﻛﺪ 
+ ﻗﻄﻊ اﻟﻌﻨﺐ اﻟﻜﺎﻣﻠﺔ واﻟﻤﻜﺴﺮات أو اﻟﻔﺸﺎر، ﻷن ﻫﺬه اﻷﻃﻌﻤﺔ ﻣﻦ اﻟﻤﺮﺟﺢ أن ﻳﺨﺘﻨﻖ اﻟﻄﻔﻞ ﺑﻬﺎ.ﺗﺠﻨﺐ 
+ﺗﺮك اﻟﻄﻔﻞ ﻟﻮﺣﺪه أﺑﺪاً ﻋﻨﺪﻣﺎ ﻳﺄﻛﻞ.ﻋﺪم  
+  أﺷﻬﺮ 6-8
+  ﺷﻬﺮ9-12
+ ﺷﻬﺮ+12
+ﻟﻠﺤﺼﻮل ﻋﻠﻰ وﺻﻔﺎت ﺻﺤﻴﺔ
+ﻟﻠﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل اﻟﺮﺟـــــﺎء 
+ﻣﺴﺢ اﻟﺒﺎرﻛﻮد 
+
+10
+  ﻗﺒﻞ أن ﺗﻜﻮن ﻟﺪﻳﻪ اﻟﻤﻬﺎراتإن اﻟﺒﺪء ﻓﻲ ﺗﻐﺬﻳﺔ اﻟﺮﺿﻴﻊ ﺑﺎﻷﻃﻌﻤﺔ
+اﻟﻼزﻣﺔ ﻟﺒﻠﻌﻬﺎ ﻗﺪ ﻳﺆدي إﻟﻰ اﺧﺘﻨﺎﻗﻪ، ﻟﺬا ﻣﻦ اﻟﻤﻬﻢ ﺗﺤﺮي ﻋﻼﻣﺎت 
+اﻻﺳﺘﻌﺪاد ﻟﻠﺒﺪء ﺑﺈﻃﻌﺎﻣﻪ و اﻟﺤﺮص ﻋﻠﻰ اﻵﺗﻲ: 
+إﻋﻄـــﺎء اﻟﻄﻔـــﻞ اﻟﻮﻗـــﺖ اﻟﻜﺎﻓﻲ ﻟﻠﺘﻌـــﻮّد ﻋﻠﻰ ﻗﻮام وﻛﺘـــﻞ اﻟﻄﻌﺎم اﻟﻤﺨﺘﻠﻔـــﺔ واﺗﻘﺎن ﻣﻬـــﺎرة اﻟﻤﻀﻎ واﺑﺘﻼع 
+اﻟﻄﻌﺎم، ﻟﺬا أن ﺗﻘﺪﻳﻢ ﻗﻮام اﻟﻄﻌﺎم اﻷﻛﺜﺮ ﺗﻜﺘﻼً ﺗﺪرﻳﺠﻴﺎً ﻣﻬﻢ ﻹﻛﺴﺎﺑﻬﻢ اﻟﻤﻬﺎرات اﻟﻼزﻣﺔ ﻟﻠﻤﻀﻎ. 
+ﺗﺠﻨﺐ إﻋﻄﺎﺋﻪ اﻷﻏﺬﻳﺔ ﻋﺎﻟﻴﺔ اﻟﺨﻄﺮ ﻟﻠﻐﺼﺔ أو اﻻﺧﺘﻨﺎق ﻣﺜﻞ:
+اﻟﻌﻨﺐ، اﻟﺘﻔﺎح، اﻟﺘﻤﺮ، اﻟﺠﺰر ﻏﻴﺮ اﻟﻤﻄﺒﻮخ،•  
+ اﻟﻤﻜﺴﺮات،• 
+ اﻟﻔﺸﺎر،• 
+ اﻟﺤﻠﻮﻳﺎت اﻟﺼﻠﺒﺔ واﻟﻬﻼﻣﻴﺔ ﻣﺜﻞ اﻟﺠﻴﻠﻲ ٫ اﻟﻤﺎرﺷﻤﻴﻠﻮ،• 
+ اﻟﻨﻘﺎﻧﻖ وﻗﻄﻊ اﻟﻠﺤﻢ،• 
+ اﻟﺠﺒﻦ.• 
+ واﻻﺷﺮاف ﻋﻠﻴﻪ اﻟﺠﻠﻮس ﺑﺠﻮاره داﺋﻤﺎً أﺛﻨﺎء ﺗﻨﺎول اﻟﻄﻌﺎم.  ﻣﺮاﻗﺒﺔ اﻟﻄﻔﻞ            
+ ﺑﺎﻟﻠﻌﺐ واﻟﻠﻬﻮ و اﻟﺤﺒﻮ أو اﻟﻤﺸﻲ أﺛﻨﺎء اﻷﻛﻞ.ﻋﺪم اﻟﺴﻤﺎح ﻟﻠﻄﻔﻞ             
+ ﺑﻮﺿﻊ ﻛﻤﻴﺎت ﻛﺒﻴﺮة وﻣﻠﻲء ﻓﻤﻪ ﻣﻦ اﻟﻄﻌﺎم ﻣﺮة واﺣﺪة. ﻋﺪم اﻟﺴﻤﺎح ﻟﻠﻄﻔﻞ             
+ اﻟﻨﻘﺎط اﻟﺘﺎﻟﻴﺔ ﻟﻤﺴﺎﻋﺪة اﻷﻃﻔﺎل ﻋﻠﻰ ﺗﻨﺎول اﻟﻄﻌﺎم ﺑﺸﻜﻞ ﺟﻴﺪ.ﻳﻨﺒﻐﻲ ﻣﺮاﻋﺎة             ﺧﻄﺮ اﻻﺧﺘﻨﺎق ﺑﺎﻟﻄﻌﺎم 
+ﻛﻴﻔﻴﺔ اﻟﺘﻌﺎﻣﻞ ﻣﻌﻬﺎ ؟
+• ﻳﻔﻀﻞ ﻋﻠﻰ اﻟﻮاﻟﺪﻳﻦ أن ﻳﻘﻮﻣﻮن ﺑﻌﻤﻞ ﻗﺎﺋﻤﺔ ﺑﺎﻷﻃﻌﻤﺔ اﻟﺘﻲ ﻳﺘﺤﺴﺲ ﻣﻨﻬﺎ اﻟﻄﻔﻞ .
+• ﻳﻨﺒﻐﻲ ﻋﻠﻰ اﻟﻮاﻟﺪﻳﻦ اﺗﺒﺎع ﺑﻌﺾ اﻟﺨﻄﻮات ﻟﻠﺘﻌﺮف ﻋﻠﻰ ﺣﺴﺎﺳﻴﺔ اﻟﻄﻌﺎم اﻟﻤﺤﺘﻤﻠﺔ ﻣﺜﻞ :
+- إدﺧﺎل أﻃﻌﻤﺔ ﺟﺪﻳﺪة ﺗﺪرﻳﺠﻴﺎً، واﺣﺪاً ﺗﻠﻮ اﻻﺧﺮ ﻋﻠﻰ ﻣﺪار ﺑﻀﻌﺔ أﻳﺎم .
+ ﻣﻠﻌﻘﺔ ﻛﺒﻴﺮة ( ﻣﻦ ﻃﻌﺎم ﺟﺪﻳﺪ ﻓﻲ اﻟﺒﺪاﻳﺔ .1-2 ) - إدﺧﺎل ﻛﻤﻴﺔ ﺻﻐﻴﺮة
+- اﻟﺒﺪء ﺑﺈﻋﻄﺎء اﻟﻄﻔﻞ أﻏﺬﻳﺔ ﺗﺤﺘﻮي ﻋﻠﻰ ﻋﻨﺼﺮ ﻏﺬاﺋﻲ واﺣﺪ ؛ ﻟﺘﺮى ﻛﻴﻒ ﻳﺘﻔﺎﻋﻞ اﻟﻄﻔﻞ ﻣﻊ اﻟﻄﻌﺎم اﻟﺠﺪﻳﺪ . (   ؟ Food intolerance)  ﻣﺎ ﻫﻮ ﻋﺪم ﺗﺤﻤﻞ اﻟﻄﻌﺎم
+ﻫﻮ ﻋﺪم ﺗﺤﻤﻞ اﻟﻄﻔﻞ ﻃﻌﺎم ﻣﻌﻴﻦ، ﺣﻴﺚ ﻳﺼﻌﺐ ﻋﻠﻴﻪ ﻫﻀﻤﻪ وﻣﻦ أﻛﺜﺮﻫﺎ ﺷﻴﻮﻋﺎً ) ﻋﺪم ﺗﺤﻤﻞ اﻟﻼﻛﺘﻮز واﻟﺠﻠﻮﺗﻴﻦ ( . ( ؟ Food allergy) ﻣﺎﻫﻲ ﺣﺴﺎﺳﻴﺔ اﻟﻄﻌﺎم
+ﻫﻲ ردة ﻓﻌﻞ ﺟﺴﻢ اﻟﻄﻔﻞ ﻟﺒﺮوﺗﻴﻦ ﻓﻲ اﻟﻄﻌﺎم ﻳﺴﻤﻰ ﻣﺴﺒﺒﺎت اﻟﺤﺴﺎﺳﻴﺔ ، وﻣﻦ أﻛﺜﺮﻫﺎ ﺷﻴﻮﻋﺎً : 
+ﺣﺴﺎﺳﻴﺔ اﻟﺤﻠﻴﺐ .
+ﺣﺴﺎﺳﻴﺔ اﻟﺒﻴﺾ .
+ﺣﺴﺎﺳﻴﺔ اﻟﻘﻤﺢ .ﺣﺴﺎﺳﻴﺔ اﻷﺳﻤﺎك .
+ﺣﺴﺎﺳﻴﺔ اﻟﻔﻮل اﻟﺴﻮداﻧﻲ. 
+ﺣﺴﺎﺳﻴﺔ ﻓﻮل اﻟﺼﻮﻳﺎ .
+12
+ ﺣﺴﺎﺳﻴﺔ اﻟﻄﻌﺎم ﻟﺪى اﻷﻃﻔﺎل
+/uniFE95/aAlif.fina/aMim.init/aLam.medi_aAlif.fina/aAyn.init
+ ﻃﻔﺢ ﺟﻠﺪي
+ آﻻم ﻓﻲ اﻟﻤﻌﺪة اﺣﺘﻘﺎن ﻓﻲ اﻟﻮﺟﻪ واﻷذان واﻟﻴﺪﻳﻦ
+ ﺗﻘﺮﺣﺎت ﻓﻲ اﻟﻔﻢ
+اﻻﺳﻬﺎل واﻻﻣﺴﺎك اﻟﺴﻌﺎل و اﻟﺼﻔﻴﺮ 
+13 
+ ﻳﻨﺒﻐﻲ ﻣﺮاﻋﺎة اﻟﻨﻘﺎط اﻟﺘﺎﻟﻴﺔ
+ﻟﻤﺴـــﺎﻋﺪة اﻷﻃﻔـــﺎل ﻋﻠﻰ ﺗﻨﺎول 
+اﻟﻄﻌﺎم ﺑﺸﻜﻞ ﺟﻴﺪ.
+اﻟﺘﺄﻛﺪ ﻣﻦ أن ﺷﻬﻴﺔ اﻟﻄﻔﻞ ﺟﻴﺪة 
+ﻳﺴـــﺎﻋﺪ اﻟﻨﺸـــﺎط اﻟﺒﺪﻧﻲ ﻣﺜﻞ اﻟﻠﻌﺐ ﻓﻲ اﻟﻬﻮاء اﻟﻄﻠﻖ واﻟﻠﻌﺐ اﻟﻨﺸﻂ ﻣﻊ اﻷﻃﻔﺎل ﻋﻠﻰ ﺿﻤﺎن ﺗﻤﺘﻊ اﻟﻄﻔﻞ 
+ﺑﺸﻬﻴﺔ ﺟﻴﺪة. ﻓﻜﻠﻤﺎ زاد اﻟﻨﺸﺎط اﻟﺒﺪﻧﻲ ﻟﻠﻄﻔﻞ ﺳﻴﺘﻨﺎول ﻣﺎ ﻳﻜﻔﻲ ﻣﻦ اﻟﻄﻌﺎم وﻳﺤﺼﻞ ﻋﻠﻰ اﻟﻌﻨﺎﺻﺮ اﻟﻐﺬاﺋﻴﺔ 
+اﻟﺘﻲ ﻳﺤﺘﺎﺟﻬﺎ.
+اﻟﺘﺄﻛﺪ ﻣﻦ ﺗﻨﺎول اﻟﻄﻔﻞ وﺟﺒﺎت ﻣﻨﺘﻈﻤﺔ ﻣﻐﺬﻳﺔ 
+أن اﻟﺤـــﺮص ﻋﻠـــﻰ اﻻﻧﺘﻈـــﺎم ﻓﻲ ﺗﻨﺎول اﻟﻮﺟﺒﺎت اﻟﺮﺋﻴﺴـــﻴﺔ، ﺧﺎﺻﺔ وﺟﺒﺔ اﻹﻓﻄﺎر، وﺗﻨـــﺎول وﺟﺒﺎت ﺧﻔﻴﻔﺔ ﺻﺤﻴﺔ 
+ﻣﻐﺬﻳﺔ ﺑﻴﻦ اﻟﻮﺟﺒﺎت اﻟﺮﺋﻴﺴﻴﺔ ﻳﺴﺎﻋﺪ اﻟﻄﻔﻞ ﻋﻠﻰ ﻋﺪم ﻓﻘﺪان ﺷﻬﻴﺘﻪ ﻟﻠﻮﺟﺒﺔ اﻷﺳﺎﺳﻴﺔ . 
+       ﺗﺠﻨﺐ:
+ ﺑﺄﻟﻮان اﺻﻄﻨﺎﻋﻴﺔ واﻟﻤُﺤﻼة ﺻﻨﺎﻋﻴﺎً. • اﻷﻃﻌﻤﺔ واﻟﻤﺸﺮوﺑﺎت اﻟﻤﻠﻮﻧﺔ
+واﻟﻮﺟﺒﺎت اﻟﺴﺮﻳﻌﺔ ﻻﺣﺘﻮاﺋﻬﺎ ﻋﻠﻰ ﻛﻤﻴﺔ ﻣﻠﺢ ﻻ ﺗﻨﺎﺳﺐ ﻫﺬا اﻟﻌﻤﺮ• اﻷﻃﻌﻤﺔ اﻟﺠﺎﻫﺰة  
+ )ﺣﻴﺚ ﻳﻤﻜﻦ ﻟﻸﻃﻔﺎل اﻻﺧﺘﻨﺎق(.• اﻟﻤﻜﺴﺮات اﻟﻜﺎﻣﻠﺔ 
+ﻣﺜﻞ اﻟﺸﺎي واﻟﻘﻬﻮة واﻟﻤﺸﺮوﺑﺎت اﻟﻐﺎزﻳﺔ• اﻟﻤﺸﺮوﺑﺎت اﻟﺘﻲ ﺗﺤﺘﻮي ﻋﻠﻰ ﻛﺎﻓﻴﻴﻦ  ﺗﻐﺬﻳﺔ ﺻﻐﺎر اﻷﻃﻔﺎل 
+ ﺳﻨﻮات1-3
+
+14
+.ﻳﺠﺐ ﺗﺸﺠﻴﻊ اﻷﻃﻔﺎل ﻋﻠﻰ ﺷﺮب اﻟﻤﺎء ﺑﺎﺳﺘﻤﺮار ﺧﻼل اﻟﻴﻮماﻟﻤﺎء    
+ واﻻﻧﺘﺒﺎه ﻋﻠﻰ ﻋﺪم اﻋﺘﻤﺎد ﺗﻐﺬﻳﺔ اﻟﻄﻔﻞ ﻋﻠﻴﻪ ﺑﻞ اﻋﻄﺎءه اﻟﺤﺼﺺ  اﻟﺤﻠﻴﺐ اﻟﻄﺎزج
+اﻟﻤﻨﺎﺳـــﺒﺔ ﻣﻨـــﻪ و ﻣﻦ اﻟﻤﻬﻢ اﻟﺘﻘﻠﻴﻞ ﻣﻦ ﻛﻤﻴﺔ اﻟﺤﻠﻴـــﺐ ﺗﺪرﻳﺠﻴﺎً ﻣﻊ زﻳﺎدة ﺗﻨﺎول اﻷﻃﻌﻤﺔ ﻓﻲ 
+اﻟﻮﺟﺒﺎت واﻟﻮﺟﺒﺎت اﻟﺨﻔﻴﻔﺔ؛ ﻷن ﺷﺮب اﻟﻄﻔﻞ ﻟﻠﺤﻠﻴﺐ ﺑﻜﺜﺮة ﻓﻲ ﻫﺬه اﻟﻤﺮﺣﻠﺔ ﻗﺪ ﺗﺨﻔﻒ ﻣﻦ 
+ﺷﻬﻴﺘﻪ ﻟﻠﻄﻌﺎم.  
+ﺑﺪون إﺿﺎﻓﺔ ﺳﻜﺮ. اﻟﻌﺼﺎﺋﺮ اﻟﻄﺎزﺟﺔ   
+ﺑﻌﺪ ﻣﺮور اﻟﻌﺎم اﻷول ﻳﻔﻀﻞ أن ﻳﺘﻨﺎول اﻟﻄﻔﻞ اﻟﺤﻠﻴﺐ ﻛﻤﺸـــﺮوب ﻣﻊ اﻟﻮﺟﺒﺎت 
+اﻟﺨﻔﻴﻔﺔ، وﻳﻌﺪ اﻟﺤﻠﻴﺐ ﻛﺎﻣﻞ اﻟﺪﺳـــﻢ ﻣﻨﺎﺳـــﺐ ﻟﻬﻢ، وﻳﻤﻜﻦ ادﺧﺎل ﺣﻠﻴﺐ ﻗﻠﻴﻞ اﻟﺪﺳـــﻢ ﺗﺪرﻳﺠﻴﺎً ﺑﻌﺪ 
+ﻋﻤﺮ اﻟﺴـــﻨﺘﻴﻦ ﺑﺸـــﺮط أن ﻳﻜﻮن اﻟﻄﻔﻞ ﻳﺄﻛﻞ ﺟﻴﺪاً وﻟﺪﻳﻪ ﻧﻈﺎم ﻏﺬاﺋﻲ ﻣﺘﻮازن وﻣﺘﻨﻮع، وأﻣﺎ ﺑﺎﻟﻨﺴـــﺒﺔ 
+ ﺳﻨﻮات  5 ﻣﺎ ﻣﻘﺪار اﻟﺤﻠﻴﺐ اﻟﺬي ﻳﺠﺐ ﻋﻠﻰ اﻷﻃﻔﺎل اﻟﺼﻐﺎر ﺷﺮﺑﻪ؟ﻟﻠﺤﻠﻴﺐ اﻟﺨﺎﻟﻲ ﻣﻦ اﻟﺪﺳﻢ ﻓﻬﻮ ﻏﻴﺮ ﻣﻨﺎﺳﺐ ﻛﻤﺸﺮوب ﻟﻸﻃﻔﺎل دون ﺳﻦ
+ ﻣﻞ 400 ﻻ ﻳﺤﺘﺎج اﻛﺜﺮ ﻣﻦ
+ ﻟﺘﺮ(2/3) ﻳﻮﻣﻴﺎً
+ ﻣﻞ ﻟﻠﺤﺼﻮل ﻋﻠﻰ وﺻﻔﺎت ﺻﺤﻴﺔ ﻟﻠﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل اﻟﺮﺟﺎء ﻣﺴﺢ اﻟﺒﺎرﻛﻮد 300 ﻻ ﻳﺤﺘﺎج اﻛﺜﺮ ﻣﻦ
+ ﻟﺘﺮ(1/2) ﻳﻮﻣﻴﺎًﻣﺘﻮﺳﻂ اﺣﺘﻴﺎج اﻟﻄﻔﻞ ﻟﻠﺤﻠﻴﺐ اﻟﺘﻲ ﻳﻨﺼﺢ ﺑﺈﻋﻄﺎﺋﻬﺎ ﻟﻸﻃﻔﺎل  اﻟﺬﻳﻦ ﺗﺘﺮاوح 
+ ﺳﻨﻮات 3 - 1 أﻋﻤﺎرﻫﻢ  ﺑﻴﻦ
+ﻣﺎ اﻟﻤﺸﺮوﺑﺎت 
+ ﺳﻨﺔ2  - 1   ﺳﻨﻮاتاﻷﻃﻔﺎل ﻓﻲ ﻋﻤﺮ 4 - 3 اﻷﻃﻔﺎل ﻓﻲ ﻋﻤﺮ
+  ﻣﻼﻋﻖ ﻛﺒﻴﺮة ﺑﺎﻟﻮﺟﺒﺔ اﻟﻮاﺣﺪة3-4
+  وﺟﺒﺎت ﺑﺎﻟﻴﻮم ﺑﺎﻹﺿﺎﻓﺔ ﻟﺤﻠﻴﺐ اﻷم3-4
+(  وﺟﺒـــﺎت ﺑﺎﻟﻴـــﻮم ﺑﺎﻹﺿﺎﻓـــﺔ ﻟﺤﻠﻴـــﺐ ) أو اﻟﺒﺪاﺋﻞ اﻟﻤﺼﻨﻌﺔ ﻟﺤﻠﻴﺐ اﻷم3-4
+( اﻷم أو ) ﺣﻠﻴﺐ ﻛﺎﻣﻞ اﻟﺪﺳﻢ
+15
+  ﻣﻼﻋﻖ ﻛﺒﻴﺮة ﺑﺎﻟﻮﺟﺒﺔ اﻟﻮاﺣﺪة2-3
+  وﺟﺒـــﺎت ﺑﺎﻟﻴـــﻮم ﺑﺎﻹﺿﺎﻓـــﺔ ﻟﺤﻠﻴـــﺐ2-3
+( اﻷم ) أو اﻟﺒﺪاﺋﻞ اﻟﻤﺼﻨﻌﺔ ﻟﺤﻠﻴﺐ اﻷم ﻣﻼﻋﻖ ﻛﺒﻴﺮة ﺑﺎﻟﻮﺟﺒﺔ اﻟﻮاﺣﺪة3-2ﻏﺬاء اﻟﺮﺿﻊ
+وﺻﻐﺎر اﻷﻃﻔﺎل
+ﺧﻀـــﺎر وﻓﻮاﻛـــﻪ، ﺑﻴﻀـــﺔ ﻛﺎﻣﻠـــﺔ، اﻟﺤﺒﻮب 
+اﻟﻜﺎﻣﻠـــﺔ، اﻟﺸـــﻮﻓﺎن اﻷرز، اﻟﻠﺤﻢ واﻟﺪﺟﺎج 
+واﻟﺴـــﻤﻚ، ﺟﻤﻴـــﻊ أﻧـــﻮاع اﻟﻨﺸـــﻮﻳﺎت 
+واﻟﺤﻠﻴـــﺐ واﻻﻟﺒﺎن اﻟﻄﺎزﺟـــﺔ وﻣﻨﺘﺠﺎﺗﻬﻤﺎ 
+واﻟﺰﺑﺎدي ﻏﻴﺮ اﻟﻤﻨﻜﻬـــﺔ، وﺑﺎﻹﻣﻜﺎن اﻟﺒﺪء 
+ﺧﻀﺎر وﻓﻮاﻛﻪ، اﻟﺤﺒﻮب، اﻷرز، اﻟﺸـــﻮﻓﺎن ﺑﺈدﺧﺎل اﻟﻌﺴﻞ. 
+واﻟﺨﺒـــﺰ اﻟﻄـــﺮي، اﻟﺰﺑـــﺎدي اﻟﻐﻴـــﺮ ﻣﻨﻜﻬﻪ، 
+اﻟﺒﻴﺾ، اﻟﻠﺤﻢ واﻟﺪﺟﺎج واﻟﺴﻤﻚ.ﻳﻨﺼﺢ ﺑﺎﻻﻛﺘﻔﺎء ﺑﺤﻠﻴﺐ اﻷم
+ﺧﻀـــﺎر وﻓﻮاﻛﻪ اﻟﺤﺒـــﻮب اﻟﻤﻄﺤﻮﻧﺔ ﻣﺜﻞ ﻛﻤﺼﺪر رﺋﻴﺴﻲ ﻟﻠﻐﺬاء.
+اﻷرز واﻟﺸﻮﻓﺎن. أﺷﻬﺮ0-6 + ﺷﻬﺮ12
+ أﺷﻬﺮ8-6  ﺷﻬﺮ9-12
+ﻛﻤﻴﺔ ﻧﺼﻒ ﻛﻮب ﺗﻘﺮﻳﺒﺎً ﻟﻠﻮﺟﺒﺔ اﻟﻮاﺣﺪة 
+ ﻣﻠﻌﻘﺔ ﻛﺒﻴﺮة2-1 ﻛﻤﻴﺔ ﻧﺼﻒ ﻛﻮب ﺗﻘﺮﻳﺒﺎً ﻟﻠﻮﺟﺒﺔ اﻟﻮاﺣﺪةﺣﺼﺔ اﻟﻄﻌﺎم اﻟﻮاﺣﺪة ﻟﻠﺮﺿﻊ ﺗﻌﺎدل 
+16اﻟﺤﺪﻳﺪ
+اﻟﻜﺎﻟﺴﻴﻮم
+ﻓﻴﺘﺎﻣﻴﻦ د
+ﻓﻴﺘﺎﻣﻴﻦ ج
+ﻓﻴﺘﺎﻣﻴﻦ أ
+اﻟﺰﻧﻚ/ aComma/aSad.fina/aMim.medi/aHah.medi/aLam.init/uniFE8D /aComma/aYeh.fina/aLam.medi/aKaf.init/uniFEED/aReh.fina/aBeh.medi/aLam.init/uniFE8D /aComma/aAlif.fina/aYeh.medi/aLam.init/aWaw.fina/aSad.init/aAlif.fina/aFeh.medi/aLam.init/uniFE8D
+ /aComma/aBeh.fina/aYeh.medi/aBeh.init/aZeh.fina/aLam.init/uniFE8D /aComma/aKhah.fina/aNun.init/aAlif.fina/aBeh.medi/aSin.medi/aLam.init/uniFE8D /aComma/uniFEB1/aDal.fina/aAyn.medi/aLam.init/uniFE8D
+./aAlif.fina/aYeh.init/aWaw.fina/aSad.medi/aLam.init/uniFE8D /uniFEDD/aWaw.fina/aFeh.init
+ /aComma/aMim.fina/aSin.medi/aMim.medi/aSin.medi/aLam.init/uniFE8D /aComma/aAlif.fina/aYeh.medi/aLam.init/aWaw.fina/aSad.init/aAlif.fina/aFeh.medi/aLam.init/uniFE8D /aComma/uniFE80/aLam.init_aAlif.fina/uniFEAF/aAlif.fina/aBeh.medi/aLam.init/uniFE8D
+ /aComma/uniFEAF/aWaw.fina/aLam.medi/aLam.init/uniFE8D /aComma/uniFE80/uniFE8D/aReh.fina/aDad.medi/aKhah.medi/aLam.init/uniFE8D /aTehMarbuta.fina/aYeh.medi/aQaf.init/uniFEAD/aWaw.fina/aLam.init/uniFE8D /uniFEAD/aAlif.fina/aDad.medi/aKhah.medi/aLam.init/uniFE8D
+ /aBeh.fina/aYeh.medi/aLam.medi/aHah.init /aComma/aAlif.fina/aYeh.init/aWaw.fina/aSad.medi/aLam.init/uniFE8D /aBeh.fina/aYeh.medi/aLam.medi/aHah.init /aComma/uniFEDD/aAlif.fina/aQaf.medi/aTeh.init/aReh.fina/aBeh.medi/aLam.init/uniFE8D
+/uniFEE5/aAlif.fina/aFeh.init/aWaw.fina/aShin.medi/aLam.init/uniFE8D /aBeh.fina/aYeh.medi/aLam.medi/aHah.init /aComma/uniFEAF/aWaw.fina/aLam.medi/aLam.init/uniFE8D
+./aTehMarbuta.fina/aMim.medi/aAyn.init/aDal.fina/aMim.medi/aLam.init/uniFE8D /uniFEAD/aAlif.fina/aTah.medi/aFeh.init/aLam.init_aAlifHamzabelow.fina/uniFE8D /uniFE8F/aWaw.fina/aBeh.medi/aHah.init
+ /aComma/aTah.fina/aYeh.medi/aBeh.medi/aNun.init/aReh.fina/aQaf.medi/aLam.init/uniFE8D /aComma/aYeh.fina/aLam.medi/aKaf.init/uniFEED/aReh.fina/aBeh.medi/aLam.init/uniFE8D /aComma/uniFEA9/aWaw.fina/aSin.init/aLam.init_aAlifHamza.fina/uniFE8D /uniFE95/aWaw.fina/aTeh.medi/aLam.init/uniFE8D /aComma/uniFEA1/aAlif.fina/aFeh.medi/aTeh.medi/aLam.init/uniFE8D
+ /uniFE80/uniFE8D/aReh.fina/aDad.medi/aKhah.medi/aLam.init/uniFE8D /uniFE80/aAlif.fina/aYeh.medi/aLam.init/aWaw.fina/aSad.init/aAlif.fina/aFeh.medi/aLam.init/uniFE8D /aComma/uniFE95/uniFEED/aReh.fina/aFeh.init /aBeh.fina/aYeh.init/aReh.fina/aJim.init /aComma/aBeh.fina/aNun.init/aReh.fina/aKaf.medi/aLam.init/uniFE8D
+ /aComma/aWaw.fina/aJim.medi/aNun.init/aAlif.fina/aMim.medi/aLam.init/uniFE8D /aComma/uniFEF1/aWaw.fina/aYeh.medi/aKaf.medi/aLam.init/uniFE8D /aComma/aReh.fina/aMim.medi/aHah.init/aLam.init_aAlifHamza.fina/uniFE8D/uniFEED /aReh.fina/aDad.medi/aKhah.init/aLam.init_aAlifHamza.fina/uniFE8D /aLam.fina/aFeh.medi/aLam.medi/aFeh.medi/aLam.init/uniFE8D/uniFEED
+ /aComma/aMim.fina/aTah.init/aAlif.fina/aMim.medi/aTah.medi/aLam.init/uniFE8D /aComma/aTehMarbuta.fina/aLam.init/uniFEED/uniFE8D/aReh.fina/aFeh.medi/aLam.init/uniFE8D /aComma/uniFEDD/aAlif.fina/aQaf.medi/aTeh.init/aReh.fina/aBeh.medi/aLam.init/uniFE8D /aReh.fina/aYeh.medi/aSad.medi/aAyn.init /aComma/uniFEA5/aWaw.fina/aKhah.medi/aLam.init/uniFE8D
+/aKhah.fina/aYeh.medi/aTah.medi/aBeh.medi/aLam.init/uniFE8D /aComma/uniFEB1/aAlif.fina/aNun.init/aAlif.fina/aNun.init/aLam.init_aAlifHamza.fina/uniFE8D /aComma/uniFE80/aLam.init_aAlif.fina/uniFEAF/aAlif.fina/aBeh.medi/aLam.init/uniFE8D
+ /aComma/aYeh.fina/aLam.medi/aKaf.init/uniFEED/aReh.fina/aBeh.medi/aLam.init/uniFE8D /aComma/uniFEDD/aWaw.fina/aFeh.medi/aLam.init/uniFE8D /aComma/aShin.fina/aMim.medi/aShin.medi/aMim.medi/aLam.init/uniFE8D
+ /aLam.fina/aFeh.medi/aLam.medi/aFeh.medi/aLam.init/uniFE8D /aComma/uniFE80/aLam.init_aAlif.fina/uniFEAF/aAlif.fina/aBeh.medi/aLam.init/uniFE8D /aComma/uniFEA5/aWaw.fina/aKhah.medi/aLam.init/uniFE8D /aComma/aWaw.fina/aJim.medi/aNun.init/aAlif.fina/aMim.medi/aLam.init/uniFE8D
+ /aComma/uniFE93/aWaw.fina/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aLam.medi/aHah.medi/aLam.init/uniFE8D /aAlif.fina/aKashida/aKashida/aKashida/aKashida/aKashida/aTah.init/aAlif.fina/aTah.medi/aBeh.medi/aLam.init/uniFE8D /aComma/aReh.fina/aMim.medi/aHah.init/aLam.init_aAlifHamza.fina/uniFE8D
+./uniFEDD/aAlif.fina/aQaf.medi/aTeh.init/aReh.fina/aBeh.medi/aLam.init/uniFE8D /aComma/uniFEAD/aZeh.fina/aJim.medi/aLam.init/uniFE8D /aComma/aKhah.fina/aNun.init/aAlif.fina/aBeh.medi/aSin.medi/aLam.init/uniFE8D
+ /uniFE8F/aWaw.fina/aBeh.medi/aHah.medi/aLam.init/uniFE8D /aComma /uniFEB1/aDal.fina/aAyn.medi/aLam.init/uniFE8D /aComma/uniFEDD/aWaw.fina/aFeh.medi/aLam.init/uniFE8D
+ /aComma /aYeh.fina/aNun.init/uniFE8D/uniFEA9/aWaw.fina/aSin.medi/aLam.init/uniFE8D /uniFEDD/aWaw.fina/aFeh.medi/aLam.init/uniFE8D /aComma /aTehMarbuta.fina/aLam.medi/aMim.init/aAlif.fina/aKaf.medi/aLam.init/uniFE8D
+. /aMim.fina/aSin.medi/aMim.medi/aSin.medi/aLam.init/uniFE8D /aKaf.fina/aMim.medi/aSin.init /aComma/uniFE93/aDal.fina/aBeh.medi/aKaf.medi/aLam.init/uniFE8D /aComma/aDad.fina/aYeh.medi/aBeh.medi/aLam.init/uniFE8D
+ /aKaf.fina/aMim.medi/aSin.init /aComma/uniFEE5/aWaw.fina/aMim.medi/aLam.init/aAlif.fina/aSin.medi/aLam.init/uniFE8D
+./aTehMarbuta.fina/aNun.init/aWaw.fina/aTeh.medi/aLam.init/uniFE8D /aComma/aNun.fina/aYeh.init/uniFEA9/uniFEAD/aAlif.fina/aSin.medi/aLam.init/uniFE8D
+ /uniFE95/aAlif.fina/aJim.medi/aTeh.medi/aNun.medi/aMim.init /aComma/uniFEF1/uniFEA9/aAlif.fina/aBeh.init/aZeh.fina/aLam.init/uniFE8D /aComma/aDad.fina/aYeh.medi/aBeh.medi/aLam.init/uniFE8D /uniFEAD/aAlif.fina/aFeh.medi/aSad.init
+ /aKaf.fina/aMim.medi/aSin.init /aComma/uniFEE5/aAlif.fina/aBeh.medi/aLam.init/aLam.init_aAlifHamza.fina/uniFE8D/uniFEED /aBeh.fina/aYeh.medi/aLam.medi/aHah.medi/aLam.init/uniFE8D
+./aNun.fina/aYeh.init/uniFEA9/aReh.fina/aSin.medi/aLam.init/uniFE8D /aKaf.fina/aMim.medi/aSin.init /aComma/uniFEE5/aWaw.fina/aMim.medi/aLam.init/aAlif.fina/aSin.medi/aLam.init/uniFE8D
+ /aComma/aTehMarbuta.fina/aNun.init/aWaw.fina/aTeh.medi/aLam.init/uniFE8D /aKaf.fina/aMim.medi/aSin.init /aComma/aDad.fina/aYeh.medi/aBeh.medi/aLam.init/uniFE8D /uniFEAD/aAlif.fina/aFeh.medi/aSad.init
+ /aKaf.fina/aMim.medi/aSin.init /aComma/aNun.fina/aYeh.init/uniFEA9/aReh.fina/aSin.medi/aLam.init/uniFE8D /aKaf.fina/aMim.medi/aSin.init
+/uniFEE5/aAlif.fina/aBeh.medi/aLam.init/aLam.init_aAlif.fina/uniFE8D /uniFE95/aAlif.fina/aJim.medi/aTeh.medi/aNun.medi/aMim.init /aComma/uniFEE5/aWaw.fina/aMim.medi/aLam.init/aAlif.fina/aSin.medi/aLam.init/uniFE8D
+ /aComma/uniFE93/aDal.fina/aBeh.init/aZeh.fina/aLam.init/uniFE8D /aComma/uniFE93/aDal.fina/aBeh.medi/aKaf.medi/aLam.init/uniFE8D /aComma/aDad.fina/aYeh.medi/aBeh.medi/aLam.init/uniFE8D
+./aMim.fina/aSin.init/aDal.fina/aLam.init/uniFE8D /aLam.fina/aMim.init/aAlif.fina/aKaf.medi/aLam.init/uniFE8D /aBeh.fina/aYeh.medi/aLam.medi/aHah.medi/aLam.init/uniFE8D
+ /aComma/aTehMarbuta.fina/aNun.init/aWaw.fina/aTeh.medi/aLam.init/uniFE8D /aComma/aNun.fina/aYeh.init/uniFEA9/aReh.fina/aSin.medi/aLam.init/uniFE8D /aKaf.fina/aMim.medi/aSin.init
+ /aComma/aNun.fina/aJim.init/uniFE8D/uniFEED/aDal.fina/aLam.init/uniFE8D/uniFEED /uniFEE1/aWaw.fina/aHah.medi/aLam.medi/aLam.init/uniFE8D /aComma/aDad.fina/aYeh.medi/aBeh.medi/aLam.init/uniFE8D
+./uniFEE5/aAlif.fina/aYeh.medi/aBeh.init/uniFEED/aReh.fina/aLam.init/uniFE8Dاﻟﻔﻴﺘﺎﻣﻴﻨﺎت واﻟﻤﻌﺎدن
+اﻟﻌﻨﺼﺮ
+ اﻟﻐﺬاﺋﻲاﻟﻤﺼﺎدر اﻟﺤﻴﻮاﻧﻴﺔاﻟﻤﺼﺎدر اﻟﻨﺒﺎﺗﻴﺔ ﻣﺼﺎدر اﻟﻌﻨﺎﺻﺮ اﻟﻐﺬاﺋﻴﺔ ﻟﻠﻌﺪﻳﺪ ﻣﻦ اﻟﻔﻴﺘﺎﻣﻴﻨﺎت و اﻟﻤﻌﺎدن أﻫﻤﻬﺎ اﻟﺤﺪﻳﺪ و ﻓﻴﺘﺎﻣﻴﻦ د، أ، ج.ﻳﺤﺘﺎج اﻟﺮﺿﻴﻊ واﻟﻄﻔﻞ
+ﻫﺬه اﻟﻌﻨﺎﺻﺮ اﻟﻐﺬاﺋﻴﺔ ﻣﻦ ﻃﻌﺎم اﻟﻤﻨﺰل ﻋﻦ ﻃﺮﻳﻖ إﻋﺪاد وﺟﺒﺎت ﻋﺎﻟﻴﺔ اﻟﻤﺼﺪر ﻳﻤﻜﻦ ﺗﻮﻓﻴﺮ 
+ﻣﻦ ﻫﺬه اﻟﻌﻨﺎﺻﺮ.
+17 ﺗﻘﺪﻳـــﻢ اﻟﻄﻌـــﺎم ﺑﺎﺳـــﺘﻌﻤﺎل ﻣﻌـــﺪات اﻟﻄﻌـــﺎم اﻟﻤﻠﻮﻧـــﺔ، ﻛﺬﻟـــﻚ ﺗﺸـــﻜﻴﻞ اﻟﺨﻀـــﺎر
+واﻟﻔﻮاﻛﻪ ﻋﻠﻰ اﻟﻄﺒﻖ ﻟﺠﺬب اﻧﺘﺒﺎه اﻟﻄﻔﻞ وﺗﺸﺠﻴﻌﻪ ﻋﻠﻰ ﺗﻨﺎوﻟﻪ. 
+ﻣﻦ اﻟﻤﻤﻜﻦ اﺻﻄﺤﺎب اﻟﻄﻔﻞ ﻟﻤﺮاﻛﺰ اﻟﺘﺴﻮق وﺗﻌﻠﻴﻤﻪ ﻛﻴﻔﻴﺔ ﺗﺒﻀﻊ اﻷﻛﻞ اﻟﺼﺤﻲ 
+وإﻋﺪاده ﺑﺎﻟﻤﻨﺰل. 
+ﺟﻠـــﻮس اﻟﻄﻔﻞ ﻓﻲ ﻧﻔـــﺲ اﻟﻤﻜﺎن، ﻗﺪر اﻹﻣﻜﺎن ﻟﺘﻨﺎول اﻟﻄﻌﺎم، ﺑﺤﻴﺚ ﻳﺴـــﺎﻋﺪﻫﻢ 
+ذﻟﻚ ﻋﻠﻰ اﻟﺸﻌﻮر ﺑﺎﻟﺮاﺣﺔ واﻷﻣﺎن.
+ﺗﻘﺪﻳﻢ اﻟﻄﻌﺎم ﻋﻨﺪﻣﺎ ﻳﻜﻮن اﻟﻄﻔﻞ ﺟﺎﺋﻌﺎً.
+اﻷﻛﻞ ﻣﻌﺎً، وﻫﺬا ﻳﺠﻌﻞ أوﻗﺎت اﻟﻮﺟﺒﺎت أﻛﺜﺮ ﻣﺘﻌﺔ . 
+ﺗﺸـــﺠﻴﻊ اﻟﻄﻔـــﻞ ﻋﻠﻰ ﺗﻨﺎول اﻟﻄﻌـــﺎم ﺑﻨﻔﺴـــﻪ؛ ﻷن اﻷﻃﻔﺎل ﻗﺪ ﻳﺘﺸـــﺠﻌﻮن ﻟﺘﻨﺎول 
+اﻟﻄﻌﺎم ﺑﺎﻟﻜﻤﻴﺔ اﻟﻤﻨﺎﺳﺒﺔ ﻟﻬﻢ إذا ﻛﺎﻧﺖ ﻟﺪﻳﻬﻢ اﻟﺴﻴﻄﺮة.
+ﻋﺪم اﻟﻘﻠﻖ إذا ﺗﻔﺎوﺗﺖ ﺷﻬﻴﺔ اﻟﻄﻔﻞ ﻣﻦ ﻳﻮم ﻵﺧﺮ، ﻓﻘﺪ ﺗﺘﻐﻴﺮ وﺗﺘﻔﺎوت أﺛﻨﺎء ﻧﻤﻮه 
+وﺗﻄﻮره ﻓﻲ اﻟﺴﻨﺔ اﻷوﻟﻰ.
+ﻣﻌﺮﻓـــﺔ ﻣـــﺎذا ﺗﻨﺎول اﻟﻄﻔﻞ ﺧـــﻼل اﻟﻴﻮم وﺧﺎﺻﺔ ﻣـــﺎ ﺑﻴﻦ اﻟﻮﺟﺒﺎت ﺣﺘـــﻰ ﻳﻜﻮن ﻟﺪى 
+اﻷﻫﻞ ﺗﺼﻮر ﻋﻦ ﺷﻬﻴﺘﻪ.
+ﻻ ﻳﺠـــﺐ ﺗﻘﺪﻳـــﻢ وﺟﺒﺎت ﺧﻔﻴﻔﺔ ﻛﺎﻟﺤﻠﻮﻳﺎت ﻋﺎﻟﻴﺔ اﻟﺴـــﻜﺮ داﺋﻤﺎً ﻣﺎ ﺑﻴﻦ اﻟﻮﺟﺒﺎت ﺣﺘﻰ 
+ﻻ ﻳﻔﻘﺪ اﻟﻄﻔﻞ ﺷﻬﻴﺘﻪ ﻟﻠﻮﺟﺒﺔ اﻟﺮﺋﻴﺴﻴﺔ.  ﻧﺼﺎﺋﺢ ﻟﺘﺸﺠﻴﻊ اﻷﻃﻔﺎل 
+ﻋﻠﻰ ﺗﻨﺎول اﻟﻄﻌﺎم 
+ﺑﺸﻜﻞ ﺟﻴﺪ
+ﺧﻔﺾ اﻟﺴﻜﺮ واﻟﻤﻠﺢ ﻓﻲ اﻟﻨﻈﺎم اﻟﻐﺬاﺋﻲ ﻟﻠﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل
+18. ﻋﺪم إﺿﺎﻓﺔ اﻟﺴﻜﺮ واﻟﻤﻠﺢ أﺛﻨﺎء ﺗﺤﻀﻴﺮ وﺟﺒﺎﺗﻬﻢ اﻟﻐﺬاﺋﻴﺔﻟﻠﺮﺿﻊ   o
+. اﻟﺘﻘﻠﻴﻞ ﻗﺪر اﻟﻤﺴﺘﻄﺎعﻟﺼﻐﺎر اﻷﻃﻔﺎل   o
+. ﺑﻤﺎ ﻳﺴﻤﻰ )ﺳﻜﺮ ﻧﺒﺎت( ﻟﻴﺲ ﺑﺪﻳﻞ ﺻﺤﻲ ﻋﻦ اﻟﺴﻜﺮ وﻻ ﻳﺠﺐ إﺿﺎﻓﺘﻪ ﻟﻠﻤﺎءاﻟﺴﻜﺮ اﻟﻤﻀﺎف ﻟﻠﻤﺎء   o
+ : ﻗﺒﻞ اﻟﺸﺮاء وﺗﺠﻨﺐ اﺧﺘﻴﺎر اﻷﻃﻌﻤﺔ اﻟﺘﻲ ﺗﺤﺘﻮي ﻋﻠﻰ ﻛﻤﻴﺎت ﻋﺎﻟﻴﺔ ﻣﻦ اﻟﻤﻠﺢ ﻣﺜﻞﻗﺮاءة اﻟﻤﻠﺼﻖ اﻟﻐﺬاﺋﻲ   o
+ ﻣﻨﺘﺠﺎت اﻷﺟﺒﺎن واﻟﺼﻠﺼﺎت وﻋﻠﻰ ﻛﻤﻴﺎت ﻋﺎﻟﻴﺔ ﻣﻦ اﻟﺴـــﻜﺮﻳﺎت اﻟﻤﻀﺎﻓﺔ ﻣﺜﻞ ﺑﻌﺾ ﺣﺒﻮب اﻹﻓﻄﺎر وﺑﺴـــﻜﻮﻳﺖ
+اﻷﻃﻔﺎل. 
+ ﻣﻨﺘﺠﺎت اﻟﺤﻠﻴﺐ واﻟﺰﺑﺎدي اﻟﻤﻨﻜﻪ واﺳﺘﺒﺪاﻟﻬﺎ ﺑﻤﻨﺘﺠﺎت اﻟﺤﻠﻴﺐ واﻟﺰﺑﺎدي اﻟﻌﺎدي.ﺗﺠﻨﺐ اﺧﺘﻴﺎر   o
+. أو اﻟﻤﺤﻔﻮﻇﺔ ﺑﺎﻟﺴﻜﺮﺗﺠﻨﺐ اﻟﻔﻮاﻛﻪ اﻟﻤﻌﻠﺒﺔ  o
+  واﺳﺘﺒﺪاﻟﻬﺎ ﺑﺤﺒﻮب اﻻﻓﻄﺎر اﻟﻌﺎدﻳﺔﺗﺠﻨﺐ ﺣﺒﻮب اﻻﻓﻄﺎر اﻟﻤﺤﻼة   o
+  ﺗﺤﺖ ﻣﺴـــﻤﻰ ﺷـــﺮاب أو ﻧﻜﺘﺎر اﻟﻔﺎﻛﻬﺔ واﺳـــﺘﺒﺪاﻟﻬﺎ ﺑﺎﻟﻌﺼﺎﺋﺮ اﻟﻄﺎزﺟﺔ - ﺑﺪون اﺿﺎﻓﺔ ﺗﺠﻨﺐ ﻋﺼﺎﺋﺮ اﻟﻔﺎﻛﻬﺔ  o
+.ﺳﻜﺮ
+ اﻟﺨﻀﺮوات واﻟﻔﻮاﻛﻪ اﻟﻤﺠﻤﺪة اﻟﺨﺎﻟﻴﺔ ﻣﻦ إﺿﺎﻓﺔ اﻟﻤﻠﺢ واﻟﺴﻜﺮ أو ﺷﺮاب اﻟﻔﺎﻛﻬﺔ. اﺧﺘﻴﺎر  o
+ ﻣﻜﻌﺒـــﺎت ﻣـــﺮق اﻟﺪﺟـــﺎج واﻟﺼﻠﺼـــﺎت اﻟﺠﺎﻫﺰة ﻟﻄﻌـــﺎم اﻟﺮﺿﻊ وﺻﻐـــﺎر اﻷﻃﻔـــﺎل. ﻛﻤﺎ ﻳﻤﻜﻦﻋـــﺪم اﺳـــﺘﺨﺪام    o
+ .اﺳﺘﺒﺪاﻟﻬﺎ ﺑﺎﻟﻤﻨﻜﻬﺎت اﻟﻄﺒﻴﻌﻴﺔ ﻣﺜﻞ: ﺑﻮدرة اﻟﺒﺼﻞ واﻟﺜﻮم وﺻﻠﺼﺔ اﻟﻄﻤﺎﻃﻢ اﻟﻤﺤﻀﺮة ﺑﺎﻟﻤﻨﺰل
+ إﺑﻌﺎد اﻟﺼﻠﺼﺎت اﻟﺠﺎﻫﺰة )ﺻﻠﺼﺎت اﻟﻄﺎوﻟﺔ( ﻋﻨﺪ اﺻﻄﺤﺎب اﻟﻄﻔﻞ ﻟﺘﻨﺎول اﻟﻄﻌﺎم ﺧﺎرج اﻟﻤﻨﺰل.ﻃﻠﺐ   o ﺗﺘﺸـــﻜﻞ ﺗﻔﻀﻴﻼت اﻟﺘـــﺬوق وﻋـــﺎدات اﻷﻛﻞ واﻟﺘﻌﻮد ﻓﻲ 
+، ﻟﺬﻟﻚ ﻣﻦ اﻟﻤﻬﻢ ﺗﻘﺪﻳﻢ اﻷﻃﻌﻤﺔ اﻟﺘﻲ وﻗﺖ ﻣﺒﻜﺮ ﻋﻨﺪ اﻷﻃﻔـــﺎل
+ﺗﺤﺘﻮي ﻋﻠﻰ ﻧﺴﺒﺔ ﻗﻠﻴﻠﺔ ﻣﻦ اﻟﺴﻜﺮ اﻟﻤﻀﺎف واﻟﻤﻠﺢ، ﻣﻦ أﻫﻢ اﻟﻨﺼﺎﺋﺢ 
+اﻟﻐﺬاﺋﻴﺔ اﻟﺘﺎﻟﻲ:
+(WHO) ﺗﻮﺻﻲ ﻣﻨﻈﻤﺔ اﻟﺼﺤﺔ اﻟﻌﺎﻟﻤﻴﺔ
+ ﺳﻨﻮات5                           أﻻ ﻳﺘﺠﺎوز اﻷﻃﻔﺎل دون ﺳﻦ
+ ﻣﻼﻋﻖ ﺻﻐﻴﺮة(5)  ﺟﻢ ﻣﻦ اﻟﺴﻜﺮ ﺑﺎﻟﻴﻮم25                         
+اﻟﻤﻠﺢ واﻟﺴﻜﺮ
+19.(2016)  دون ﺳﻦ اﻟﺨﺎﻣﺴﺔ ﻣﻦ اﻟﺴﻤﻨﺔ ﻣﻠﻴﻮن ﻃﻔﻞ 24 ﻳﻌﺎﻧﻲ
+ﻣﻦ أﻛﺜﺮ اﻟﻌﻮاﻣﻞ اﻟﺘﻲ ﺗﺆدي إﻟﻰ اﻹﺻﺎﺑﺔ ﺑﻤﺸﺎﻛﻞ ﺗﺴﻮس اﺳﺘﻬﻼك اﻟﺴﻜﺮﻳﺎت 
+اﻷﺳﻨﺎن ﻋﻨﺪ اﻷﻃﻔﺎل.
+ﻋﺎﻣﻼً ﻣﺴﺎﻫﻤﺎً ﻳﻌﺪ زﻳﺎدة اﺳـــﺘﻬﻼك اﻟﻤﺸﺮوﺑﺎت اﻟﻤﺤﻼة ﺑﺎﻟﺴﻜﺮ 
+ﻓﻲ ارﺗﻔﺎع ﻣﺴﺘﻮﻳﺎت اﻟﺴﻤﻨﺔ ﻟﺪى اﻷﻃﻔﺎل.
+ ﻫﻢ اﻻﻛﺜﺮ ﻓﺎﻷﻃﻔـــﺎل اﻟﺬﻳﻦ ﻳﻌﺎﻧـــﻮن ﻣﻦ زﻳﺎدة اﻟﻮزن واﻟﺴــــــﻤﻨﺔ
+ﻋﺮﺿﺔ ﻟﻺﺻﺎﺑﺔ ﺑﻤﺸﺎﻛﻞ ﺻﺤﻴﺔ ﺧﻄﻴﺮة ﻓﻲ اﻟﻤﺴـــﺘﻘﺒﻞ ﺑﻤﺎ ﻓﻲ ذﻟﻚ داء اﻟﺴﻜﺮي ﻣﻦ اﻟﻨﻮع 
+اﻟﺜﺎﻧﻲ، وارﺗﻔـــﺎع ﺿﻐﻂ اﻟﺪم، واﻟﺮﺑﻮ وﻏﻴﺮﻫﺎ ﻣﻦ ﻣﺸـــﺎﻛﻞ اﻟﺠﻬﺎز اﻟﺘﻨﻔﺴـــﻲ، وأﻳﻀﺎً ﻗﺪ ﻳﺆدي 
+إﻟﻰ اﺿﻄﺮاﺑﺎت ﻓﻲ اﻟﻨﻮم واﻣﺮاض اﻟﻜﺒﺪ
+ﻳﻘﻠﻞ ﻣﻦ ﺧﻄﺮ اﻻﺻﺎﺑﺔ ﺑﺰﻳﺎدة اﻟﻮزن واﻟﻤﺸـــﺎﻛﻞ ﻟــــــﺬا أن ﺗﻘﻠﻴﻞ ﺗﻨﺎول اﻟﺴـــﻜﺮ 
+اﻟﻤﺮﺗﺒﻄﺔ ﺑﻬﺎ ﻣﺴﺘﻘﺒﻼً.
+اﻟﻤﺸﺒﻌﺔ أن ﺗﺠﻌﻞ اﻟﻄﻔﻞ ﻳﻤﻜﻦ ﻟﻸﻃﻌﻤﺔ اﻟﻤﺤﻼة واﻟﻐﻨﻴﺔ ﺑﺎﻟﺪﻫﻮن 
+ﻳﺸﻌﺮ ﺑﺎﻻﻣﺘﻼء دون ﺗﻮﻓﻴﺮ اﻟﻌﻨﺎﺻﺮ اﻟﻐﺬاﺋﻴﺔ اﻷﺳﺎﺳﻴﺔ اﻟﺘﻲ ﻳﺤﺘﺎﺟﻬﺎ ﻟﻠﻨﻤﻮ اﻟﺼﺤﻲ.
+:اﻟﺤﻔﻆ ﺑﻌﺪ اﻟﺘﺤﻀﻴﺮ
+ﻃﺮﻳﻘﺔ اﻟﺤﻔﻆ
+ اﻏﻼق ﻋﻠﺐ اﻷﻃﻌﻤﺔ ﺑﺤﺮص ﻟﻤﻨﻊ ﻓﺴﺎد وﺗﺄﻛﺴﺪ اﻟﻄﻌﺎم.o
+  ﺣﻔـــﻆ اﻷﻃﻌﻤـــﺔ اﻟﻨﻴﺌـــﺔ ﺑﺸـــﻜﻞ ﻣﻨﻔﺼﻞ ﻋـــﻦ اﻷﻃﻌﻤﺔ اﻟﻤﻄﺒﻮﺧـــﺔ واﻷﻃﻌﻤﺔ اﻟﻤﺴـــﺒﺒﺔo
+.ﻟﻠﺤﺴﺎﺳﻴﺔ
+ﻣﺪة اﻟﺤﻔﻆ
+ ﻳﺠﺐ اﻻ ﺗﺰﻳﺪ ﻣﺪة ﺗﺮك اﻷﻃﻌﻤﺔ اﻟﻤﻄﺒﻮﺧﺔ ﺑﺪرﺟﺔ ﺣﺮارة اﻟﻐﺮﻓﺔ ﻋﻦ ﺳـــﺎﻋﺘﻴﻦ وﺑﻌﺪ ذﻟﻚ o
+ .ﻳﺠﺐ ﺣﻔﻈﻪ ﺑﺎﻟﺜﻼﺟﺔ أو اﻟﻔﺮﻳﺰر
+ ﻳﻤﻜﻦ ﺣﻔﻆ اﻷﻃﻌﻤﺔ ﺑﺎﻟﺜﻼﺟﺔ واﺳﺘﻬﻼﻛﻬﺎ ﺧﻼل ﻳﻮﻣﻴﻦ وﺑﺎﻟﻔﺮﻳﺰر ﻟﻤﺪة ﺷﻬﺮ. o
+: اﻻﻧﺘﺒﺎه ﻟﻔﺘﺮات اﻟﺼﻼﺣﻴﺔ ﻷﻃﻌﻤﺔ اﻟﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل اﻟﻤﻌﻠﺒﺔ، ﺣﻴﺚ أنo
+ ﺗﻌﻨﻲ ان اﻟﻤﻨﺘﺞ ﺻﺎﻟﺢ ﻟﻼﺳـــﺘﻬﻼك ﻗﺒﻞ ﺗﺎرﻳﺦ اﻧﺘﻬﺎءه ﻓﻘﻂ،ﺗﺎرﻳﺦ اﻻﻧﺘﻬﺎء/ﻳﺴـــﺘﻬﻠﻚ ﻗﺒﻞ:  
+وﻻ ﻳﺼﺢ اﺳﺘﺨﺪاﻣﻪ ﺑﻌﺪ اﻻﻧﺘﻬﺎء.
+ ﺗﻌﻨـــﻲ أن اﻟﻤﻨﺘﺞ ﺻﺎﻟﺢ ﻟﻸﻛﻞ ﺣﺘﻰ ﺑﻌﺪ اﻟﺘﺎرﻳـــﺦ اﻟﻤﺤﺪد ﻟﻜﻦ ﻳﺼﺒﺢ ﻳﻔﻀـــﻞ اﺳـــﺘﻬﻼﻛﻪ ﻗﺒﻞ:
+ﺑﺠﻮدة أﻗﻞ.
+وﻗـــﺪ أﻟﺰﻣـــﺖ اﻟﻬﻴﺌﺔ اﻟﻌﺎﻣﺔ ﻟﻠﻐـــﺬاء واﻟﺪواء ﻣﺼﻨﻌﻲ وﻣﺴـــﺘﻮردي أﻏﺬﻳـــﺔ اﻟﺮﺿﻊ وﺻﻐﺎر 
+ﻟﻠﻤﻨﺘﺠﺎت اﻟﻐﺬاﺋﻴﺔ ﻟﻠﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل ﻗﺒﻞ اﻷﻃﻔﺎل ﻋﻠﻰ ذﻛﺮ ﻃﺮﻳﻘﺔ اﻟﺘﺨﺰﻳﻦ واﻟﺤﻔﻆ 
+اﻟﻔﺘﺢ وﺑﻌﺪه ﻟﺤﻔﻈﻬﺎ ﺑﺎﻟﻄﺮﻳﻘﺔ اﻟﺼﺤﻴﺤﺔ ﻟﻠﺤﻔﺎظ ﻋﻠﻰ ﺻﺤﺔ اﻟﺮﺿﻴﻊ واﻟﻄﻔﻞ. 
+ﺗﻘﺪﻳﻢ اﻟﻄﻌﺎم:
+ﻓﻲ اﻟﺜﻼﺟﺔ ﻓﻲ ﻏﻀﻮن ﻳﻮﻣﻴﻦ. ﻳﺠﺐ ﺗﻨﺎول اﻟﻄﻌﺎم اﻟﻤﻮﺟﻮد  o
+  ﺗﻤﺎﻣًﺎ ﻗﺒﻞ إﻋﺎدة ﺗﺴﺨﻴﻨﻪ. اﻟﻄﺮﻳﻘﺔ اﻷﻛﺜﺮ أﻣﺎﻧًﺎ ﻟﻠﻘﻴﺎم ﺑﺬﻟﻚ ﻫﻲ  ﻳﺠﺐ ﺗﺬوﻳﺐ اﻟﻄﻌﺎم اﻟﻤﺠﻤﺪo
+.ﺗﺮﻛﻪ ﻓﻲ اﻟﺜﻼﺟﺔ ﻃﻮال اﻟﻠﻴﻞ أو اﺳﺘﺨﺪام إﻋﺪاد ﺗﺬوﻳﺐ اﻟﺜﻠﺞ ﻓﻲ اﻟﻤﻴﻜﺮووﻳﻒ
+ ﻳﺠﺐ اﻟﺘﺄﻛﺪ ﻣﻦ ﻣﺪى ﺳﺨﻮﻧﺘﻪ، ﺛﻢ ﺗﺮﻛﻪ ﻳﺒﺮد ﻗﺒﻞ إﻋﻄﺎﺋﻪ ﻟﻠﻄﻔﻞ. ﻋﻨﺪ إﻋﺎدة ﺗﺴﺨﻴﻦ اﻟﻄﻌﺎم، o
+. ﻋﻨﺪ اﺳﺘﺨﺪام اﻟﻤﻴﻜﺮووﻳﻒ، وﻓﺤﺺ درﺟﺔ ﺳﺨﻮﻧﺘﻪ ﻗﺒﻞ إﻃﻌﺎﻣﻪ ﻟﻠﻄﻔﻞ اﻻﻧﺘﺒﺎه o
+. اﻟﻄﻌﺎم اﻟﻤﻄﺒﻮخ أﻛﺜﺮ ﻣﻦ ﻣﺮة ﻟﻜﻲ ﻻ ﻳﻔﻘﺪ ﻗﻴﻤﺘﻪ اﻟﻐﺬاﺋﻴﺔ ﻋﺪم ﺗﺴﺨﻴﻦ o
+. ﻋﺪم ﺣﻔﻆ وإﻋﺎدة اﺳﺘﺨﺪام اﻟﻄﻌﺎم اﻟﺬي ﺗﻨﺎول اﻟﻄﻔﻞ ﻧﺼﻔﻬﺎ ﻳﺠﺐ oاﻟﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل
+ﺳﻼﻣﺔ ﻃﻌﺎم 
+20
+
+اﻟﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل
+21
+ ﻳﺠـــﺐ اﻟﺤﺮص ﻋﻠـــﻰ اﻟﻨﻈﺎﻓﺔ ﻋﻨﺪ ﺗﺤﻀﻴﺮ أﻃﻌﻤـــﺔ اﻟﺮﺿﻊ وﺻﻐﺎر
+ﻟﺘﻔـــﺎدي اﺻﺎﺑﺘﻬﻢ ﺑﺎﻷﻣـــﺮاض ﻧﻈﺮاً ﻷﻧﻬﻢ ﻣﻌﺮﺿﻮن ﺑﺸـــﻜﻞ اﻷﻃﻔـــﺎل ﻓﻲ اﻟﻤﻨﺰل 
+ﺧﺎص ﻟﻠﺒﻜﺘﻴﺮﻳﺎ اﻟﺘﻲ ﻳﻤﻜﻦ أن ﺗﺴﺒﺐ اﻟﺘﺴﻤﻢ اﻟﻐﺬاﺋﻲ ﻟﻀﻌﻒ ﻣﻨﺎﻋﺘﻬﻢ ﻓﻲ ﻫﺬا اﻟﻌﻤﺮ.
+ﻗﺒـــﻞ ﺗﺤﻀﻴﺮ ﻏﺴـــﻞ اﻟﻴﺪﻳـــﻦ ﺟﻴـــﺪًا 
+اﻟﻄﻌـــﺎم وﺑﻌﺪ ﻟﻤـــﺲ اﻟﻄﻌﺎم اﻟﻨﻲء 
+ﻣﺜﻞ اﻟﻠﺤﻮم واﻟﺪﺟﺎج واﻷﺳﻤﺎك. اﺳـــﺘﺨﺪام ﻣﻌﺪات ﻃﻌﺎم ﺧﺎﺻﺔ
+ﻟﻠﺤـــﻮم وأﺧﺮى ﻟﻠﺨﻀﺎر ﻟﻤﻨﻊ اﻧﺘﺸـــﺎر 
+اﻟﺒﻜﺘﻴﺮﻳﺎ.
+ﻋﻠﻰ ﻧﻈﺎﻓﺔ اﻷﺳﻄﺢ.اﻟﻤﺤﺎﻓﻈﺔ   اﻟﻤﺴﺘﺨﺪﻣﺔ ﻏﺴﻞ ﺟﻤﻴﻊ اﻷدوات
+ﻟﻠﺘﺤﻀﻴﺮ ﺑﺎﻟﻤﺎء اﻟﺴﺎﺧﻦ واﻟﺼﺎﺑﻮن.أﺛﻨﺎء اﻟﺘﺤﻀﻴﺮ:
+
+22/uniFE8F/aWaw.fina/aBeh.medi/aHah.medi/aLam.init/uniFE8D /aNun.fina/aMim.init /aTehMarbuta.fina/aAyn.medi/aNun.medi/aSad.medi/aMim.medi/aLam.init/uniFE8D /aTehMarbuta.fina/aYeh.init/aDhal.fina/aGhayn.init/aLam.medi_aAlifHamza.fina/aLam.init  اﻟﺘـــﻲ ﺗﻜﻮن ﺗﻜـــﻮن ﻣﺮﺗﺒﺔ ﺗﺮﺗﻴًـــﺎ ﺗﻨﺎزﻟﻴًﺎ اﻻﻧﺘﺒﺎه ﻟﻠﻌﻤﺮ اﻟﻤﻨﺎﺳﺐ ﻟﻠﻤﻨﺘﺞ 
+ﺣﺴﺐ ﻧﺴـــﺒﻬﺎ ، ﻓﺎﻟﻤﻜﻮن اﻷﺳﺎﺳﻲ 
+ﻳﻜـــﻮن ﺗﺮﺗﻴﺒـــﻪ أوﻻ ، ﻓﻤﺜـــﻼً إذا ﻛﺎﻧﺖ 
+ﻣﻜﺘـــﻮب ﻃﻤﺎﻃـــﻢ أوﻻ ﻓﻬﻮ اﻷﻋﻠﻰ 
+ﺣﻴﺚ ﻳﻮﺿﺢ ﻃﺒﻴﻌﺔ اﻟﻤﻨﺘﺞ ﺑﺎﻟﻤﻨﺘﺞ ﻣﻘﺎرﻧﺔً ﺑﺒﺎﻗﻲ اﻟﻌﻨﺎﺻﺮ.  /aJim.fina/aKashida/aKashida/aKashida/aKashida/aKashida/aTeh.medi/aNun.medi/aMim.medi/aLam.init/uniFE8D /aMim.fina/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aSin.init/uniFE8D
+/uniFE8F/aWaw.fina/aBeh.medi/aHah.medi/aLam.init/uniFE8D /aNun.fina/aMim.init /aTehMarbuta.fina/aAyn.medi/aNun.medi/aSad.medi/aMim.medi/aLam.init/uniFE8D /aTehMarbuta.fina/aYeh.init/aDhal.fina/aGhayn.init/aLam.medi_aAlifHamza.fina/aLam.init اﺗﺒﺎع ﺗﻌﻠﻴﻤﺎت اﻟﺘﺤﻀﻴﺮ واﻻﺳﺘﻌﻤﺎل
+اﺗﺒـــﺎع ﺗﻌﻠﻴﻤﺎت اﻟﺘﺨﺰﻳـــﻦ واﻟﺤﻔﻆ ﻗﺒﻞ 
+وﺑﻌـــﺪ ﻓﺘـــﺢ اﻟﻌﺒـــﻮة )وﻗﺪ ﺗﻜـــﻮن ﻓﻲ 
+ﻣﺮﻓﻖ ﻣﻨﻔﺼﻞ(.
+اﻟﺘﺄﻛـــﺪ ﻣـــﻦ ﻋـــﺪم وﺟـــﻮد أي ﻣـــﺎدة o
+.ﺗﺴﺒﺐ اﻟﺤﺴﺎﺳﻴﺔ ﻟﻠﺮﺿﻴﻊ/uniFE95/aAlif.fina/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aNun.init/aWaw.fina/aKaf.medi/aMim.medi/aLam.init/uniFE8D /aTehMarbuta.fina/aMim.medi/aYehHamza.init/aAlif.fina/aQaf.init
+ اﻟﺘﺮﻛﻴـــﺰ ﻋﻠﻰ اﻟﻘﻴـــﻢ اﻟﻐﺬاﺋﻴﺔ ﻟﻠﻤﻨﺘﺞ
+ﻛﻤﻴـــﺔ اﻟﺴـــﻜﺮ واﻟﻤﻠـــﺢ ﻓـــﻲ اﻟﺤﺼـــﺔ 
+اﻟﻮاﺣﺪة ./ aTehMarbuta.fina/aKashida/aKashida/aKashida/aYeh.medi/aYehHamza.init/uniFE8D/aDhal.fina/aGhayn.medi/aLam.init/uniFE8D /aMim.fina/aKashida/aKashida/aKashida/aYeh.medi/aQaf.medi/aLam.init/uniFE8D اﻟﺘﺄﻛﺪ ﻣﻦ ﺗﺎرﻳﺦ اﻟﺼﻼﺣﻴﺔ/aTehMarbuta.fina/aKashida/aKashida/aKashida/aKashida/aKashida/aYeh.medi/aHah.init/aLam.medi_aAlif.fina/aSad.medi/aLam.init/uniFE8D /aKhah.fina/aKashida/aKashida/aKashida/aKashida/aYeh.init/uniFEAD/aAlif.fina/aTeh.init/aReh.fina/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aKashida/aMim.medi/aAyn.medi/aLam.init/uniFE8D
+:/aAlifMaksura.fina/aLam.medi/aAyn.init /uniFEB9/aReh.fina/aHah.medi/aLam.init/uniFE8D/uniFEEDﻗﺮاءة اﻟﺒﻄﺎﻗﺔ اﻟﻐﺬاﺋﻴﺔ
+ﻷﻏﺬﻳﺔ اﻟﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل
+ﺗﺤﺘﻮي اﻷﻃﻌﻤﺔ اﻟﻤﻌﺒﺄة وﻣﻨﻬﺎ أﻏﺬﻳﺔ اﻟﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل ﻋﻠﻰ اﻟﺒﻄﺎﻗﺔ اﻟﻐﺬاﺋﻴﺔ اﻟﺬي ﻳﻮﺿﺢ 
+ﻃﺒﻴﻌﺔ اﻟﻤﻨﺘﺞ وﻣﻜﻮﻧﺎﺗﻪ. ﻫﻨﺎك اﻟﻌﺪﻳﺪ ﻣﻦ اﻟﻨﻘﺎط اﻟﻤﻬﻤﺔ اﻟﺘﻲ ﻳﺠﺐ ﻣﺮاﻋﺎﺗﻬﺎ ﻋﻨﺪ ﺷـــﺮاء ﻃﻌﺎم 
+اﻟﺮﺿـــﻊ وﺻﻐـــﺎر اﻷﻃﻔـــﺎل اﻟﺠﺎﻫـــﺰ ﻻﺧﺘﻴﺎر ﻣﻨﺘﺠـــﺎت أﻛﺜﺮ ﺻﺤﻴﺔ ﻟﺬا ﻳﻨﺒﻐـــﻲ ﻗﺮاءة اﻟﺒﻄﺎﻗـــﺔ اﻟﻐﺬاﺋﻴﺔ 
+ﺑﺸﻜﻞ ﺟﻴﺪ واﻟﺤﺮص ﻋﻠﻰ اﻵﺗﻲ:
+
+23
+ وﺿﻊ ﺣﺪ أﻗﺼﻰ ﻟﻤﺤﺘﻮﻳﺎت اﻟﻌﻨﺎﺻﺮ اﻟﻐﺬاﺋﻴﺔ ﻓﻲ اﻟﻤﻨﺘﺞ ﻣﺜﻞ: )اﻟﺤﺪ  
+اﻷﻗﺼﻰ ﻟﻠﺪﻫﻮن واﻟﺴﻜﺮ وﻏﻴﺮه(
+ﻣﻨﻊ اﺳﺘﺨﺪام اﻟﺪﻫﻮن اﻟﻤﻬﺪرﺟﺔ ﺟﺰﺋﻴﺎً. 
+ أﺷﻬﺮ ﻓﻤﺎ ﻓﻮق.6 اﻟﻌﻤﺮ اﻟﻤﻮﺻﻰ اﺳﺘﺨﺪام اﻟﻤﻨﺘﺞ ﻟﻪ، 
+اﻹﻓﺼﺎح ﻋﻦ ﻣﺴﺒﺒﺎت اﻟﺤﺴﺎﺳﻴﺔ أﻟﺰﻣـــﺖ اﻟﻬﻴﺌـــﺔ اﻟﻌﺎﻣـــﺔ ﻟﻠﻐـــﺬاء واﻟـــﺪواء ﻣﺼﻨﻌـــﻲ 
+وﻣﺴﺘﻮردي أﻏﺬﻳﺔ اﻟﺮﺿﻊ وﺻﻐﺎر اﻷﻃﻔﺎل ﺑﺎﻵﺗﻲ:
+

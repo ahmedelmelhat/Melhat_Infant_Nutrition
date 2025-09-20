@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby Nutrition Guide - دليل تغذية الطفل</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-baby"></i>
+                    <h1 class="app-title" data-en="BabyNutri Guide" data-ar="دليل تغذية الطفل">BabyNutri Guide</h1>
+                </div>
+                <div class="header-controls">
+                    <button class="lang-toggle" onclick="toggleLanguage()">
+                        <i class="fas fa-globe"></i>
+                        <span class="lang-text" data-en="العربية" data-ar="English">العربية</span>
+                    </button>
+                </div>
+            </div>
+            <div class="doctor-info">
+                <p class="doctor-name" data-en="Dr. Ahmed Elmelhat" data-ar="د. أحمد الملهاط">Dr. Ahmed Elmelhat</p>
+                <p class="doctor-subtitle" data-en="Pediatric specialist" data-ar="أخصائي الأطفال">Pediatric specialist</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#calculator" class="nav-link" data-en="Nutrition Calculator" data-ar="حاسبة التغذية">Nutrition Calculator</a></li>
+                <li><a href="#guidelines" class="nav-link" data-en="Guidelines" data-ar="الإرشادات">Guidelines</a></li>
+                <li><a href="#foods" class="nav-link" data-en="Food Database" data-ar="قاعدة الأطعمة">Food Database</a></li>
+                <li><a href="#advice" class="nav-link" data-en="General Advice" data-ar="نصائح عامة">General Advice</a></li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <div class="hero">
+                    <div class="hero-content">
+                        <h2 class="hero-title" data-en="Complete Guide to Infant Weaning Foods" data-ar="الدليل الشامل لأطعمة فطام الرضع">Complete Guide to Infant Weaning Foods</h2>
+                        <p class="hero-subtitle" data-en="Professional nutritional guidance for infants 6 months to 1 year" data-ar="إرشادات غذائية مهنية للرضع من 6 أشهر إلى سنة">Professional nutritional guidance for infants 6 months to 1 year</p>
+                        <div class="hero-features">
+                            <div class="feature">
+                                <i class="fas fa-calculator"></i>
+                                <span data-en="Personalized Nutrition Calculator" data-ar="حاسبة التغذية الشخصية">Personalized Nutrition Calculator</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-book"></i>
+                                <span data-en="Evidence-Based Guidelines" data-ar="إرشادات مبنية على الأدلة">Evidence-Based Guidelines</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-utensils"></i>
+                                <span data-en="Age-Appropriate Food Suggestions" data-ar="اقتراحات طعام مناسبة للعمر">Age-Appropriate Food Suggestions</span>
+                            </div>
+                        </div>
+                        <button class="cta-button" onclick="showSection('calculator')" data-en="Start Nutrition Assessment" data-ar="ابدأ تقييم التغذية">Start Nutrition Assessment</button>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=500&h=400&fit=crop&crop=faces" alt="Baby eating" class="baby-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nutrition Calculator Section -->
+        <section id="calculator" class="section">
+            <div class="container">
+                <h2 class="section-title" data-en="Nutrition Calculator" data-ar="حاسبة التغذية">Nutrition Calculator</h2>
+                <div class="calculator-card">
+                    <form id="nutritionForm" class="nutrition-form">
+                        <div class="form-group">
+                            <label for="babyAge" data-en="Baby's Age" data-ar="عمر الطفل">Baby's Age</label>
+                            <div class="age-input">
+                                <input type="number" id="ageMonths" min="6" max="24" placeholder="Months">
+                                <span data-en="months" data-ar="شهر">months</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="babyWeight" data-en="Baby's Weight (kg)" data-ar="وزن الطفل (كجم)">Baby's Weight (kg)</label>
+                            <input type="number" id="babyWeight" step="0.1" min="4" max="20" placeholder="e.g., 8.5">
+                        </div>
+                        <div class="form-group">
+                            <label for="feedingType" data-en="Current Feeding Type" data-ar="نوع التغذية الحالي">Current Feeding Type</label>
+                            <select id="feedingType">
+                                <option value="breastfeeding" data-en="Breastfeeding" data-ar="رضاعة طبيعية">Breastfeeding</option>
+                                <option value="formula" data-en="Formula Feeding" data-ar="رضاعة صناعية">Formula Feeding</option>
+                                <option value="mixed" data-en="Mixed Feeding" data-ar="رضاعة مختلطة">Mixed Feeding</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="calculate-btn" data-en="Get Recommendations" data-ar="احصل على التوصيات">Get Recommendations</button>
+                    </form>
+
+                    <div id="recommendations" class="recommendations hidden">
+                        <h3 class="recommendations-title" data-en="Personalized Recommendations" data-ar="التوصيات الشخصية">Personalized Recommendations</h3>
+                        <div id="recommendationContent"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guidelines Section -->
+        <section id="guidelines" class="section">
+            <div class="container">
+                <h2 class="section-title" data-en="Weaning Guidelines by Age" data-ar="إرشادات الفطام حسب العمر">Weaning Guidelines by Age</h2>
+                <div class="guidelines-grid">
+                    <div class="guideline-card">
+                        <div class="age-badge">6-8 <span data-en="months" data-ar="أشهر">months</span></div>
+                        <h3 data-en="Early Weaning" data-ar="الفطام المبكر">Early Weaning</h3>
+                        <ul class="guideline-list">
+                            <li data-en="Iron-fortified single-grain cereals" data-ar="حبوب مدعمة بالحديد">Iron-fortified single-grain cereals</li>
+                            <li data-en="Pureed vegetables (sweet potato, carrot)" data-ar="خضروات مهروسة (بطاطا حلوة، جزر)">Pureed vegetables (sweet potato, carrot)</li>
+                            <li data-en="Pureed fruits (banana, apple, pear)" data-ar="فواكه مهروسة (موز، تفاح، كمثرى)">Pureed fruits (banana, apple, pear)</li>
+                            <li data-en="2-3 meals per day" data-ar="2-3 وجبات يومياً">2-3 meals per day</li>
+                        </ul>
+                        <div class="meal-amount">
+                            <strong data-en="Amount: 2-3 tablespoons per meal" data-ar="الكمية: 2-3 ملاعق طعام لكل وجبة">Amount: 2-3 tablespoons per meal</strong>
+                        </div>
+                    </div>
+
+                    <div class="guideline-card">
+                        <div class="age-badge">8-10 <span data-en="months" data-ar="أشهر">months</span></div>
+                        <h3 data-en="Progressive Weaning" data-ar="الفطام التدريجي">Progressive Weaning</h3>
+                        <ul class="guideline-list">
+                            <li data-en="Mashed foods with soft lumps" data-ar="أطعمة مهروسة مع قطع طرية">Mashed foods with soft lumps</li>
+                            <li data-en="Well-cooked meat, chicken, fish" data-ar="لحم، دجاج، سمك مطبوخ جيداً">Well-cooked meat, chicken, fish</li>
+                            <li data-en="Egg yolk (well-cooked)" data-ar="صفار البيض (مطبوخ جيداً)">Egg yolk (well-cooked)</li>
+                            <li data-en="Finger foods (soft bread, pasta)" data-ar="أطعمة بالأصابع (خبز طري، معكرونة)">Finger foods (soft bread, pasta)</li>
+                            <li data-en="3 meals + 1-2 snacks" data-ar="3 وجبات + 1-2 وجبة خفيفة">3 meals + 1-2 snacks</li>
+                        </ul>
+                        <div class="meal-amount">
+                            <strong data-en="Amount: 1/4 to 1/2 cup per meal" data-ar="الكمية: 1/4 إلى 1/2 كوب لكل وجبة">Amount: 1/4 to 1/2 cup per meal</strong>
+                        </div>
+                    </div>
+
+                    <div class="guideline-card">
+                        <div class="age-badge">10-12 <span data-en="months" data-ar="أشهر">months</span></div>
+                        <h3 data-en="Advanced Weaning" data-ar="الفطام المتقدم">Advanced Weaning</h3>
+                        <ul class="guideline-list">
+                            <li data-en="Family foods (chopped/minced)" data-ar="أطعمة العائلة (مقطعة/مفرومة)">Family foods (chopped/minced)</li>
+                            <li data-en="Whole egg (well-cooked)" data-ar="البيض الكامل (مطبوخ جيداً)">Whole egg (well-cooked)</li>
+                            <li data-en="Dairy products (yogurt, cheese)" data-ar="منتجات الألبان (زبادي، جبن)">Dairy products (yogurt, cheese)</li>
+                            <li data-en="Self-feeding encouraged" data-ar="تشجيع الإطعام الذاتي">Self-feeding encouraged</li>
+                            <li data-en="3 meals + 2 snacks" data-ar="3 وجبات + 2 وجبة خفيفة">3 meals + 2 snacks</li>
+                        </ul>
+                        <div class="meal-amount">
+                            <strong data-en="Amount: 1/2 to 3/4 cup per meal" data-ar="الكمية: 1/2 إلى 3/4 كوب لكل وجبة">Amount: 1/2 to 3/4 cup per meal</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Food Database Section -->
+        <section id="foods" class="section">
+            <div class="container">
+                <h2 class="section-title" data-en="Food Database" data-ar="قاعدة الأطعمة">Food Database</h2>
+                <div class="food-categories">
+                    <div class="category-tabs">
+                        <button class="tab-btn active" onclick="showFoodCategory('cereals')" data-en="Cereals & Grains" data-ar="الحبوب والنشويات">Cereals & Grains</button>
+                        <button class="tab-btn" onclick="showFoodCategory('vegetables')" data-en="Vegetables" data-ar="الخضروات">Vegetables</button>
+                        <button class="tab-btn" onclick="showFoodCategory('fruits')" data-en="Fruits" data-ar="الفواكه">Fruits</button>
+                        <button class="tab-btn" onclick="showFoodCategory('proteins')" data-en="Proteins" data-ar="البروتينات">Proteins</button>
+                        <button class="tab-btn" onclick="showFoodCategory('dairy')" data-en="Dairy" data-ar="الألبان">Dairy</button>
+                    </div>
+
+                    <div id="food-content" class="food-content">
+                        <!-- Content will be dynamically loaded -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- General Advice Section -->
+        <section id="advice" class="section">
+            <div class="container">
+                <h2 class="section-title" data-en="General Nutrition Advice" data-ar="نصائح التغذية العامة">General Nutrition Advice</h2>
+                <div class="advice-grid">
+                    <div class="advice-card">
+                        <div class="advice-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3 data-en="Timing" data-ar="التوقيت">Timing</h3>
+                        <p data-en="Start weaning at 6 months. Never before 4 months or after 7 months." data-ar="ابدأ الفطام في عمر 6 أشهر. لا تبدأ قبل 4 أشهر أو بعد 7 أشهر.">Start weaning at 6 months. Never before 4 months or after 7 months.</p>
+                    </div>
+
+                    <div class="advice-card">
+                        <div class="advice-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3 data-en="Food Safety" data-ar="سلامة الطعام">Food Safety</h3>
+                        <p data-en="Always cook food thoroughly. Avoid honey, nuts, and choking hazards." data-ar="اطبخ الطعام جيداً دائماً. تجنب العسل والمكسرات والأطعمة المسببة للاختناق.">Always cook food thoroughly. Avoid honey, nuts, and choking hazards.</p>
+                    </div>
+
+                    <div class="advice-card">
+                        <div class="advice-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3 data-en="Patience" data-ar="الصبر">Patience</h3>
+                        <p data-en="It may take 8-10 attempts before baby accepts new foods. Stay patient!" data-ar="قد يحتاج الطفل 8-10 محاولات قبل أن يتقبل الأطعمة الجديدة. تحلى بالصبر!">It may take 8-10 attempts before baby accepts new foods. Stay patient!</p>
+                    </div>
+
+                    <div class="advice-card">
+                        <div class="advice-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 data-en="Allergies" data-ar="الحساسية">Allergies</h3>
+                        <p data-en="Introduce one new food at a time. Wait 3-5 days before introducing another." data-ar="قدم طعاماً جديداً واحداً في كل مرة. انتظر 3-5 أيام قبل تقديم طعام جديد آخر.">Introduce one new food at a time. Wait 3-5 days before introducing another.</p>
+                    </div>
+                </div>
+
+                <div class="preparation-tips">
+                    <h3 class="tips-title" data-en="Food Preparation Tips" data-ar="نصائح تحضير الطعام">Food Preparation Tips</h3>
+                    <div class="tips-grid">
+                        <div class="tip-item">
+                            <i class="fas fa-fire"></i>
+                            <div>
+                                <h4 data-en="Steaming" data-ar="الطبخ بالبخار">Steaming</h4>
+                                <p data-en="Best method to preserve nutrients in vegetables and fruits" data-ar="أفضل طريقة للحفاظ على العناصر الغذائية في الخضروات والفواكه">Best method to preserve nutrients in vegetables and fruits</p>
+                            </div>
+                        </div>
+                        <div class="tip-item">
+                            <i class="fas fa-blender"></i>
+                            <div>
+                                <h4 data-en="Pureeing" data-ar="الهرس">Pureeing</h4>
+                                <p data-en="Start with smooth purees, gradually introduce texture" data-ar="ابدأ بالمهروس الناعم، ثم أدخل القوام تدريجياً">Start with smooth purees, gradually introduce texture</p>
+                            </div>
+                        </div>
+                        <div class="tip-item">
+                            <i class="fas fa-snowflake"></i>
+                            <div>
+                                <h4 data-en="Storage" data-ar="التخزين">Storage</h4>
+                                <p data-en="Freeze in ice cube trays for convenient portions" data-ar="جمد في قوالب الثلج للحصول على حصص مناسبة">Freeze in ice cube trays for convenient portions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <p data-en="Developed by Dr. Ahmed Elmelhat" data-ar="تطوير د. أحمد الملهاط">Developed by Dr. Ahmed Elmelhat</p>
+                    <p data-en="For educational purposes only. Always consult your pediatrician." data-ar="لأغراض تعليمية فقط. استشر طبيب الأطفال دائماً.">For educational purposes only. Always consult your pediatrician.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a>
+                    <a href="#" data-en="Terms of Use" data-ar="شروط الاستخدام">Terms of Use</a>
+                    <a href="#" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
